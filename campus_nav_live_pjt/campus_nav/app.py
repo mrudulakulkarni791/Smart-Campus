@@ -148,8 +148,16 @@ def route():
     lang = request.args.get("lang", "en"); lang = lang if lang in FLOOR_NAME else "en"
     r = campus.route(request.args.get("from", "F0_gate"), request.args.get("to", ""), lang, mode_of(request.args))
     if not r: return jsonify({"error": "No route found"}), 404
+    # if not request.args.get("nolog"):
+    #     db.run("INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)", (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"]))
+    # return jsonify(r)
     if not request.args.get("nolog"):
-        db.run("INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)", (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"]))
+        try:
+            db.run(
+                "INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)",
+                (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"])
+        except Exception:
+            app.logger.exception("Route search logging failed")
     return jsonify(r)
 
 # @app.route("/api/chat", methods=["POST"])
