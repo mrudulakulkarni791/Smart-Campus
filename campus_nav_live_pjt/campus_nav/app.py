@@ -35,8 +35,45 @@ def headers(r):
 
 db.init()
 OV_PATH, FAQ_PATH, INFO_PATH = "data/overrides.json", "data/faq.json", "data/college_info.json"
-jload = lambda p, d: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
-def jsave(p, obj): json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# jload = lambda p, d: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
+# def jsave(p, obj): json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# Project directory
+BASE_DIR = Path(__file__).resolve().parent
+
+# Vercel has a read-only application directory.
+# Use /tmp for generated files on Vercel.
+if os.getenv("VERCEL"):
+    DATA_WRITE_DIR = Path("/tmp/campus_navigation_data")
+else:
+    DATA_WRITE_DIR = BASE_DIR / "data"
+
+DATA_WRITE_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def jload(p, default):
+    source_path = BASE_DIR / p
+    runtime_path = DATA_WRITE_DIR / Path(p).name
+
+    # Prefer runtime-generated data if available.
+    file_path = runtime_path if runtime_path.exists() else source_path
+
+    if file_path.exists():
+        with open(file_path, "r", encoding="utf-8") as f:
+            return json.load(f)
+
+    return default
+
+
+def jsave(p, obj):
+    file_path = DATA_WRITE_DIR / Path(p).name
+
+    with open(file_path, "w", encoding="utf-8") as f:
+        json.dump(
+            obj,
+            f,
+            ensure_ascii=False,
+            indent=1
+        )
 
 campus = bot = None
 def reload_all():
