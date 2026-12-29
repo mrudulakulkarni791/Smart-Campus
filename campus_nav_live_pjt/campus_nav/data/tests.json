@@ -1,0 +1,274 @@
+[
+ {
+  "q": "where is the library",
+  "expect": "faq:library"
+ },
+ {
+  "q": "लाइब्रेरी कहाँ है",
+  "expect": "faq:library"
+ },
+ {
+  "q": "लायब्ररी कुठे आहे",
+  "expect": "faq:library"
+ },
+ {
+  "q": "library pls",
+  "expect": "faq:library"
+ },
+ {
+  "q": "where is canteen",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "कैंटीन का रास्ता बताओ",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "कॅन्टीन कुठे आहे",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "i am hungry where can i eat",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "nearest washroom",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "टॉयलेट कहाँ है",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "स्वच्छतागृह कुठे आहे",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "where is the restroom",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "where is the lift",
+  "expect": "faq:lift"
+ },
+ {
+  "q": "लिफ्ट कहाँ है",
+  "expect": "faq:lift"
+ },
+ {
+  "q": "लिफ्ट कुठे आहे",
+  "expect": "faq:lift"
+ },
+ {
+  "q": "fire emergency exit",
+  "expect": "faq:exit"
+ },
+ {
+  "q": "बाहर निकलने का रास्ता",
+  "expect": "faq:exit"
+ },
+ {
+  "q": "बाहेर जायचा रस्ता",
+  "expect": "faq:exit"
+ },
+ {
+  "q": "emergency number",
+  "expect": "faq:emergency"
+ },
+ {
+  "q": "एम्बुलेंस नंबर",
+  "expect": "faq:emergency"
+ },
+ {
+  "q": "where do i pay fees",
+  "expect": "faq:cash"
+ },
+ {
+  "q": "फीस कहाँ जमा करें",
+  "expect": "faq:cash"
+ },
+ {
+  "q": "फी कुठे भरायची",
+  "expect": "faq:cash"
+ },
+ {
+  "q": "principal office",
+  "expect": "faq:principal"
+ },
+ {
+  "q": "प्रिंसिपल का ऑफिस कहाँ है",
+  "expect": "faq:principal"
+ },
+ {
+  "q": "प्रिंसिपल ऑफिस कुठे आहे",
+  "expect": "faq:principal"
+ },
+ {
+  "q": "college timings",
+  "expect": "faq:timings"
+ },
+ {
+  "q": "कॉलेज का समय क्या है",
+  "expect": "faq:timings"
+ },
+ {
+  "q": "कॉलेजची वेळ काय आहे",
+  "expect": "faq:timings"
+ },
+ {
+  "q": "hello",
+  "expect": "faq:greet"
+ },
+ {
+  "q": "नमस्ते",
+  "expect": "faq:greet"
+ },
+ {
+  "q": "नमस्कार",
+  "expect": "faq:greet"
+ },
+ {
+  "q": "thank you",
+  "expect": "faq:thanks"
+ },
+ {
+  "q": "धन्यवाद",
+  "expect": "faq:thanks"
+ },
+ {
+  "q": "where is the first aid room",
+  "expect": "faq:firstaid"
+ },
+ {
+  "q": "exam cell",
+  "expect": "faq:exam"
+ },
+ {
+  "q": "where is the fluid mechanics lab",
+  "expect": "F1_102"
+ },
+ {
+  "q": "फ्लुइड मैकेनिक्स लैब कहाँ है",
+  "expect": "F1_102"
+ },
+ {
+  "q": "फ्लुइड मेकॅनिक्स लॅब कुठे आहे",
+  "expect": "F1_102"
+ },
+ {
+  "q": "take me to network lab",
+  "expect": "F3_302"
+ },
+ {
+  "q": "नेटवर्क लैब कहाँ है",
+  "expect": "F3_302"
+ },
+ {
+  "q": "नेटवर्क लॅब कुठे आहे",
+  "expect": "F3_302"
+ },
+ {
+  "q": "where is the machine learning lab",
+  "expect": "F4_419"
+ },
+ {
+  "q": "मशीन लर्निंग लैब कहाँ है",
+  "expect": "F4_419"
+ },
+ {
+  "q": "database lab",
+  "expect": "F3_301A"
+ },
+ {
+  "q": "physics lab kahan hai",
+  "expect": "F2_215"
+ },
+ {
+  "q": "फिजिक्स लॅब कुठे आहे",
+  "expect": "F2_215"
+ },
+ {
+  "q": "where is the language lab",
+  "expect": "F1_114"
+ },
+ {
+  "q": "chemistry lab",
+  "expect": "F2_216"
+ },
+ {
+  "q": "केमिस्ट्री लैब कहाँ है",
+  "expect": "F2_216"
+ },
+ {
+  "q": "drawing hall",
+  "expect": "F2_212"
+ },
+ {
+  "q": "yoga room",
+  "expect": "F5_526A"
+ },
+ {
+  "q": "योगा रूम कुठे आहे",
+  "expect": "F5_526A"
+ },
+ {
+  "q": "cad lab",
+  "expect": "F5_517"
+ },
+ {
+  "q": "design lab and tom lab",
+  "expect": "F5_501"
+ },
+ {
+  "q": "makers space",
+  "expect": "F5_518"
+ },
+ {
+  "q": "department library",
+  "expect": "F5_520"
+ },
+ {
+  "q": "where is the auditorium",
+  "expect": "faq:auditorium"
+ },
+ {
+  "q": "welding shop",
+  "expect": "F0_022F"
+ },
+ {
+  "q": "CNC shop kahan hai",
+  "expect": "F0_022H"
+ },
+ {
+  "q": "room 210",
+  "expect": "F2_210"
+ },
+ {
+  "q": "रूम 101 कहाँ है",
+  "expect": "F1_101"
+ },
+ {
+  "q": "रूम नंबर १२५ कुठे आहे",
+  "expect": "F1_125"
+ },
+ {
+  "q": "take me to 301",
+  "expect": "F3_301A"
+ },
+ {
+  "q": "room 413",
+  "expect": "F4_413"
+ },
+ {
+  "q": "where is 529",
+  "expect": "F5_529"
+ },
+ {
+  "q": "लॅब ४१९",
+  "expect": "F4_419"
+ },
+ {
+  "q": "room no 322",
+  "expect": "F3_322"
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "q": "which floor is the library on",
+  "expect": "faq:library"
+ },
+ {
+  "q": "i need to return a book",
+  "expect": "faq:library"
+ },
+ {
+  "q": "लाइब्रेरी किस मंजिल पर है",
+  "expect": "faq:library"
+ },
+ {
+  "q": "ग्रंथालय कोणत्या मजल्यावर आहे",
+  "expect": "faq:library"
+ },
+ {
+  "q": "where can i have lunch",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "कैंटीन किधर है",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "कँटीन कुठं आहे",
+  "expect": "faq:canteen"
+ },
+ {
+  "q": "is there a washroom nearby",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "मुझे वॉशरूम जाना है",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "मला टॉयलेटला जायचे आहे",
+  "expect": "faq:toilet"
+ },
+ {
+  "q": "how do i go out of the building quickly",
+  "expect": "faq:exit"
+ },
+ {
+  "q": "elevator",
+  "expect": "faq:lift"
+ },
+ {
+  "q": "जीना कहाँ है",
+  "expect": "faq:stairs"
+ },
+ {
+  "q": "i want to meet the principal",
+  "expect": "faq:principal"
+ },
+ {
+  "q": "पूछताछ कहाँ है",
+  "expect": "faq:reception"
+ },
+ {
+  "q": "hall ticket collection",
+  "expect": "faq:exam"
+ },
+ {
+  "q": "fee payment",
+  "expect": "faq:cash"
+ },
+ {
+  "q": "what are the college hours",
+  "expect": "faq:timings"
+ },
+ {
+  "q": "good morning",
+  "expect": "faq:greet"
+ },
+ {
+  "q": "सुप्रभात",
+  "expect": "faq:greet"
+ },
+ {
+  "q": "environmental engg lab",
+  "expect": "F1_104"
+ },
+ {
+  "q": "environment lab",
+  "expect": "F1_104"
+ },
+ {
+  "q": "geotech lab",
+  "expect": "F1_116"
+ },
+ {
+  "q": "siemens drive lab",
+  "expect": "F3_314"
+ },
+ {
+  "q": "bosch lab",
+  "expect": "F3_316"
+ },
+ {
+  "q": "programing lab",
+  "expect": "F3_303"
+ },
+ {
+  "q": "प्रोग्रामिंग लैब",
+  "expect": "F3_303"
+ },
+ {
+  "q": "ai lab",
+  "expect": "F4_424"
+ },
+ {
+  "q": "ए आय लॅब",
+  "expect": "F4_424"
+ },
+ {
+  "q": "data structure lab",
+  "expect": "F4_423"
+ },
+ {
+  "q": "simulation lab",
+  "expect": "F4_402"
+ },
+ {
+  "q": "room number 215",
+  "expect": "F2_215"
+ },
+ {
+  "q": "215 kahan hai",
+  "expect": "F2_215"
+ },
+ {
+  "q": "mujhe 306 jana hai",
+  "expect": "F3_306"
+ },
+ {
+  "q": "रूम ५१६",
+  "expect": "F5_516"
+ },
+ {
+  "q": "tutorial room 502",
+  "expect": "F5_502"
+ },
+ {
+  "q": "computer center",
+  "expect": "F1_112"
+ },
+ {
+  "q": "कंप्यूटर सेंटर कहाँ है",
+  "expect": "F2_202"
+ }
+]

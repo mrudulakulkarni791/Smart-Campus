@@ -1,0 +1,6929 @@
+{
+ "meta": {
+  "px_per_m": 10.3,
+  "floors": 6,
+  "size": [
+   1310,
+   926
+  ],
+  "crop": [
+   70,
+   95,
+   1200,
+   525
+  ]
+ },
+ "nodes": {
+  "F0_c0": {
+   "name": "",
+   "floor": 0,
+   "x": 190,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c1": {
+   "name": "",
+   "floor": 0,
+   "x": 233,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c2": {
+   "name": "",
+   "floor": 0,
+   "x": 312,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c3": {
+   "name": "",
+   "floor": 0,
+   "x": 388,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c4": {
+   "name": "",
+   "floor": 0,
+   "x": 392,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c5": {
+   "name": "",
+   "floor": 0,
+   "x": 456,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c6": {
+   "name": "",
+   "floor": 0,
+   "x": 492,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c7": {
+   "name": "",
+   "floor": 0,
+   "x": 549,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c8": {
+   "name": "",
+   "floor": 0,
+   "x": 550,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c9": {
+   "name": "",
+   "floor": 0,
+   "x": 598,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c10": {
+   "name": "",
+   "floor": 0,
+   "x": 659,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c11": {
+   "name": "",
+   "floor": 0,
+   "x": 671,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c12": {
+   "name": "",
+   "floor": 0,
+   "x": 678,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c13": {
+   "name": "",
+   "floor": 0,
+   "x": 742,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c14": {
+   "name": "",
+   "floor": 0,
+   "x": 777,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c15": {
+   "name": "",
+   "floor": 0,
+   "x": 786,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c16": {
+   "name": "",
+   "floor": 0,
+   "x": 799,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c17": {
+   "name": "",
+   "floor": 0,
+   "x": 864,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c18": {
+   "name": "",
+   "floor": 0,
+   "x": 868,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c19": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c20": {
+   "name": "",
+   "floor": 0,
+   "x": 1026,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c21": {
+   "name": "",
+   "floor": 0,
+   "x": 1106,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c22": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c23": {
+   "name": "",
+   "floor": 0,
+   "x": 598,
+   "y": 328,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c24": {
+   "name": "",
+   "floor": 0,
+   "x": 598,
+   "y": 358,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c25": {
+   "name": "",
+   "floor": 0,
+   "x": 742,
+   "y": 280,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c26": {
+   "name": "",
+   "floor": 0,
+   "x": 742,
+   "y": 314,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c27": {
+   "name": "",
+   "floor": 0,
+   "x": 742,
+   "y": 358,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c28": {
+   "name": "",
+   "floor": 0,
+   "x": 648,
+   "y": 358,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c29": {
+   "name": "",
+   "floor": 0,
+   "x": 668,
+   "y": 358,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c30": {
+   "name": "",
+   "floor": 0,
+   "x": 648,
+   "y": 396,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c31": {
+   "name": "",
+   "floor": 0,
+   "x": 648,
+   "y": 406,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c32": {
+   "name": "",
+   "floor": 0,
+   "x": 648,
+   "y": 455,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c33": {
+   "name": "",
+   "floor": 0,
+   "x": 660,
+   "y": 505,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c34": {
+   "name": "",
+   "floor": 0,
+   "x": 665,
+   "y": 575,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c35": {
+   "name": "",
+   "floor": 0,
+   "x": 190,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c36": {
+   "name": "",
+   "floor": 0,
+   "x": 190,
+   "y": 330,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c37": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 246,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c38": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 250,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c39": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 295,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c40": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 298,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c41": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 323,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c42": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 330,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c43": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 408,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c44": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 432,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c45": {
+   "name": "",
+   "floor": 0,
+   "x": 1140,
+   "y": 440,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c46": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 307,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c47": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 342,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c48": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 382,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c49": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 421,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c50": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 445,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_c51": {
+   "name": "",
+   "floor": 0,
+   "x": 922,
+   "y": 450,
+   "tags": [],
+   "hidden": true
+  },
+  "F0_005a": {
+   "name": "Store (005a)",
+   "floor": 0,
+   "x": 233,
+   "y": 154,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F0_005b": {
+   "name": "Store 005b",
+   "floor": 0,
+   "x": 312,
+   "y": 154,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F0_004": {
+   "name": "Store (004)",
+   "floor": 0,
+   "x": 392,
+   "y": 154,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F0_003": {
+   "name": "Store (003)",
+   "floor": 0,
+   "x": 456,
+   "y": 154,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F0_002B": {
+   "name": "Pantry (002B)",
+   "floor": 0,
+   "x": 492,
+   "y": 142,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_002A": {
+   "name": "Board Room (002A)",
+   "floor": 0,
+   "x": 550,
+   "y": 153,
+   "tags": [
+    "hall"
+   ],
+   "hidden": false
+  },
+  "F0_001": {
+   "name": "Conference Room (001)",
+   "floor": 0,
+   "x": 671,
+   "y": 154,
+   "tags": [
+    "hall"
+   ],
+   "hidden": false
+  },
+  "F0_015": {
+   "name": "Staff/Guest Gents Toilet (015)",
+   "floor": 0,
+   "x": 777,
+   "y": 190,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_016": {
+   "name": "Staff/Guest Ladies Toilet (016)",
+   "floor": 0,
+   "x": 799,
+   "y": 178,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_017": {
+   "name": "Power Engine Lab (017)",
+   "floor": 0,
+   "x": 868,
+   "y": 152,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_018": {
+   "name": "Strength of Material Lab (018)",
+   "floor": 0,
+   "x": 1026,
+   "y": 154,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_019": {
+   "name": "Central Stores (019)",
+   "floor": 0,
+   "x": 1106,
+   "y": 238,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F0_020": {
+   "name": "Girls Toilet (East wing) (020)",
+   "floor": 0,
+   "x": 1163,
+   "y": 246,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_021": {
+   "name": "Gents/Staff Toilet (East wing)(021)",
+   "floor": 0,
+   "x": 1196,
+   "y": 250,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_007": {
+   "name": "Girls Toilet (West wing) (007)",
+   "floor": 0,
+   "x": 173,
+   "y": 262,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_008": {
+   "name": "Boys Toilet (West wing)(008)",
+   "floor": 0,
+   "x": 139,
+   "y": 262,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F0_006": {
+   "name": "Auditorium(006)",
+   "floor": 0,
+   "x": 388,
+   "y": 277,
+   "tags": [
+    "hall"
+   ],
+   "hidden": false
+  },
+  "F0_sports": {
+   "name": "Sports Room",
+   "floor": 0,
+   "x": 218,
+   "y": 291,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_green": {
+   "name": "Green Room",
+   "floor": 0,
+   "x": 219,
+   "y": 341,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_kitchen": {
+   "name": "Kitchen",
+   "floor": 0,
+   "x": 229,
+   "y": 423,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_009": {
+   "name": "Canteen (009)",
+   "floor": 0,
+   "x": 378,
+   "y": 410,
+   "tags": [
+    "canteen"
+   ],
+   "hidden": false
+  },
+  "F0_010D": {
+   "name": "EDP & Purchase (010D)",
+   "floor": 0,
+   "x": 549,
+   "y": 261,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_010C": {
+   "name": "Admin Dept (010C)",
+   "floor": 0,
+   "x": 573,
+   "y": 328,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_010": {
+   "name": "Admin Department (010)",
+   "floor": 0,
+   "x": 551,
+   "y": 371,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_010B": {
+   "name": "A/C Dept (010B)",
+   "floor": 0,
+   "x": 570,
+   "y": 411,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_010A": {
+   "name": "Cash Counter (010A)",
+   "floor": 0,
+   "x": 533,
+   "y": 447,
+   "tags": [
+    "cash",
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_011": {
+   "name": "Entrance Lobby (011)",
+   "floor": 0,
+   "x": 648,
+   "y": 406,
+   "tags": [
+    "lobby"
+   ],
+   "hidden": false
+  },
+  "F0_012": {
+   "name": "Reception (012)",
+   "floor": 0,
+   "x": 668,
+   "y": 313,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_013": {
+   "name": "House Keeping Room (013)",
+   "floor": 0,
+   "x": 659,
+   "y": 263,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_023": {
+   "name": "HR Office (023)",
+   "floor": 0,
+   "x": 786,
+   "y": 262,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_025P": {
+   "name": "Principal Room (025P)",
+   "floor": 0,
+   "x": 787,
+   "y": 314,
+   "tags": [
+    "principal"
+   ],
+   "hidden": false
+  },
+  "F0_025R": {
+   "name": "Principal Reception (025R)",
+   "floor": 0,
+   "x": 768,
+   "y": 363,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_025C": {
+   "name": "C.A.O. Office (025C)",
+   "floor": 0,
+   "x": 785,
+   "y": 417,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_022": {
+   "name": "M/C Shop (022)",
+   "floor": 0,
+   "x": 1090,
+   "y": 295,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022A": {
+   "name": "M/C Shop (022A)",
+   "floor": 0,
+   "x": 1122,
+   "y": 330,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022B": {
+   "name": "Carpentry Shop (022B)",
+   "floor": 0,
+   "x": 979,
+   "y": 307,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022C": {
+   "name": "Smithy Shop (022C)",
+   "floor": 0,
+   "x": 864,
+   "y": 277,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022D": {
+   "name": "Fitting Shop (022D)",
+   "floor": 0,
+   "x": 866,
+   "y": 342,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022E": {
+   "name": "Workshop Superintendent Cabin (022E)",
+   "floor": 0,
+   "x": 974,
+   "y": 382,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F0_022F": {
+   "name": "Welding Shop (022F)",
+   "floor": 0,
+   "x": 866,
+   "y": 421,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_022G": {
+   "name": "Working Space (022G)",
+   "floor": 0,
+   "x": 987,
+   "y": 445,
+   "tags": [],
+   "hidden": false
+  },
+  "F0_022H": {
+   "name": "CNC Shop (022H)",
+   "floor": 0,
+   "x": 1111,
+   "y": 432,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_PL": {
+   "name": "Project Lab",
+   "floor": 0,
+   "x": 1178,
+   "y": 408,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F0_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 0,
+   "x": 155,
+   "y": 330,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F0_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 0,
+   "x": 1168,
+   "y": 323,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F0_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 0,
+   "x": 678,
+   "y": 250,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F0_liftC": {
+   "name": "Lift",
+   "floor": 0,
+   "x": 705,
+   "y": 280,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F0_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 0,
+   "x": 154,
+   "y": 396,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F0_exitC": {
+   "name": "Emergency Exit (Entrance)",
+   "floor": 0,
+   "x": 619,
+   "y": 396,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F0_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 0,
+   "x": 1186,
+   "y": 298,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F0_dropoff": {
+   "name": "Drop-off Lobby",
+   "floor": 0,
+   "x": 660,
+   "y": 505,
+   "tags": [
+    "entrance"
+   ],
+   "hidden": false
+  },
+  "F0_gate": {
+   "name": "Main Gate",
+   "floor": 0,
+   "x": 665,
+   "y": 575,
+   "tags": [
+    "gate"
+   ],
+   "hidden": false
+  },
+  "F1_c0": {
+   "name": "",
+   "floor": 1,
+   "x": 279,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c1": {
+   "name": "",
+   "floor": 1,
+   "x": 297,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c2": {
+   "name": "",
+   "floor": 1,
+   "x": 377,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c3": {
+   "name": "",
+   "floor": 1,
+   "x": 406,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c4": {
+   "name": "",
+   "floor": 1,
+   "x": 458,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c5": {
+   "name": "",
+   "floor": 1,
+   "x": 459,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c6": {
+   "name": "",
+   "floor": 1,
+   "x": 537,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c7": {
+   "name": "",
+   "floor": 1,
+   "x": 538,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c8": {
+   "name": "",
+   "floor": 1,
+   "x": 657,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c9": {
+   "name": "",
+   "floor": 1,
+   "x": 695,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c10": {
+   "name": "",
+   "floor": 1,
+   "x": 775,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c11": {
+   "name": "",
+   "floor": 1,
+   "x": 853,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c12": {
+   "name": "",
+   "floor": 1,
+   "x": 855,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c13": {
+   "name": "",
+   "floor": 1,
+   "x": 905,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c14": {
+   "name": "",
+   "floor": 1,
+   "x": 935,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c15": {
+   "name": "",
+   "floor": 1,
+   "x": 1014,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c16": {
+   "name": "",
+   "floor": 1,
+   "x": 1045,
+   "y": 262,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c17": {
+   "name": "",
+   "floor": 1,
+   "x": 279,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c18": {
+   "name": "",
+   "floor": 1,
+   "x": 301,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c19": {
+   "name": "",
+   "floor": 1,
+   "x": 406,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c20": {
+   "name": "",
+   "floor": 1,
+   "x": 419,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c21": {
+   "name": "",
+   "floor": 1,
+   "x": 537,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c22": {
+   "name": "",
+   "floor": 1,
+   "x": 546,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c23": {
+   "name": "",
+   "floor": 1,
+   "x": 583,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c24": {
+   "name": "",
+   "floor": 1,
+   "x": 735,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c25": {
+   "name": "",
+   "floor": 1,
+   "x": 774,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c26": {
+   "name": "",
+   "floor": 1,
+   "x": 776,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c27": {
+   "name": "",
+   "floor": 1,
+   "x": 857,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c28": {
+   "name": "",
+   "floor": 1,
+   "x": 905,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c29": {
+   "name": "",
+   "floor": 1,
+   "x": 936,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c30": {
+   "name": "",
+   "floor": 1,
+   "x": 1016,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c31": {
+   "name": "",
+   "floor": 1,
+   "x": 1045,
+   "y": 381,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c32": {
+   "name": "",
+   "floor": 1,
+   "x": 279,
+   "y": 318,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c33": {
+   "name": "",
+   "floor": 1,
+   "x": 1045,
+   "y": 323,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c34": {
+   "name": "",
+   "floor": 1,
+   "x": 1045,
+   "y": 374,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c35": {
+   "name": "",
+   "floor": 1,
+   "x": 215,
+   "y": 318,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c36": {
+   "name": "",
+   "floor": 1,
+   "x": 222,
+   "y": 318,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_c37": {
+   "name": "",
+   "floor": 1,
+   "x": 1096,
+   "y": 323,
+   "tags": [],
+   "hidden": true
+  },
+  "F1_104": {
+   "name": "Environmental Engineering Lab (104)",
+   "floor": 1,
+   "x": 458,
+   "y": 175,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_102": {
+   "name": "Fluid Mechanics Lab (102)",
+   "floor": 1,
+   "x": 538,
+   "y": 175,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_101": {
+   "name": "Seminar Hall (101)",
+   "floor": 1,
+   "x": 657,
+   "y": 175,
+   "tags": [
+    "seminar"
+   ],
+   "hidden": false
+  },
+  "F1_116": {
+   "name": "Geotechnical Lab (116)",
+   "floor": 1,
+   "x": 775,
+   "y": 175,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_117": {
+   "name": "Model Lab (117)",
+   "floor": 1,
+   "x": 855,
+   "y": 175,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_119": {
+   "name": "Civil CAD Lab (119)",
+   "floor": 1,
+   "x": 935,
+   "y": 174,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_120": {
+   "name": "Design Lab (120)",
+   "floor": 1,
+   "x": 1014,
+   "y": 174,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_106B": {
+   "name": "MCR-2 (106B)",
+   "floor": 1,
+   "x": 297,
+   "y": 188,
+   "tags": [],
+   "hidden": false
+  },
+  "F1_106A": {
+   "name": "MCR-1 (106A)",
+   "floor": 1,
+   "x": 377,
+   "y": 191,
+   "tags": [],
+   "hidden": false
+  },
+  "F1_121C": {
+   "name": "Server Room (121C)",
+   "floor": 1,
+   "x": 1092,
+   "y": 208,
+   "tags": [],
+   "hidden": false
+  },
+  "F1_107": {
+   "name": "Girls Common Room (107)",
+   "floor": 1,
+   "x": 223,
+   "y": 220,
+   "tags": [],
+   "hidden": false
+  },
+  "F1_121A": {
+   "name": "Faculty Room (121A)",
+   "floor": 1,
+   "x": 1090,
+   "y": 257,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F1_105": {
+   "name": "Transportation Engineering Lab (105)",
+   "floor": 1,
+   "x": 459,
+   "y": 297,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_103": {
+   "name": "Store Room (103)",
+   "floor": 1,
+   "x": 537,
+   "y": 287,
+   "tags": [
+    "store"
+   ],
+   "hidden": false
+  },
+  "F1_115": {
+   "name": "First Aid & Medical Room (115)",
+   "floor": 1,
+   "x": 537,
+   "y": 341,
+   "tags": [
+    "firstaid"
+   ],
+   "hidden": false
+  },
+  "F1_118": {
+   "name": "Engg. Geology Lab & Survey Lab (118)",
+   "floor": 1,
+   "x": 853,
+   "y": 293,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_129": {
+   "name": "Exam Control Room (129)",
+   "floor": 1,
+   "x": 774,
+   "y": 337,
+   "tags": [
+    "exam",
+    "office"
+   ],
+   "hidden": false
+  },
+  "F1_110": {
+   "name": " Civil HOD Cabin & Department Office (110)",
+   "floor": 1,
+   "x": 222,
+   "y": 373,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F1_124": {
+   "name": "MBA & BBA HOD Cabin & Department Office (East) (124)",
+   "floor": 1,
+   "x": 1093,
+   "y": 374,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F1_111": {
+   "name": "MCR-3 (111)",
+   "floor": 1,
+   "x": 301,
+   "y": 422,
+   "tags": [],
+   "hidden": false
+  },
+  "F1_112": {
+   "name": "Computer Centre (112+113)",
+   "floor": 1,
+   "x": 419,
+   "y": 422,
+   "tags": [
+    "computer",
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_114": {
+   "name": "Language Lab (114)",
+   "floor": 1,
+   "x": 546,
+   "y": 422,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_128": {
+   "name": "Engg. Mechanics Lab (128)",
+   "floor": 1,
+   "x": 776,
+   "y": 422,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F1_127": {
+   "name": " Civil Classroom 3 (127)",
+   "floor": 1,
+   "x": 857,
+   "y": 422,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F1_126": {
+   "name": " Civil Classroom 2 (126)",
+   "floor": 1,
+   "x": 936,
+   "y": 422,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F1_125": {
+   "name": "Civil Classroom 1 (125)",
+   "floor": 1,
+   "x": 1016,
+   "y": 422,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F1_twc": {
+   "name": "Toilets (West wing)",
+   "floor": 1,
+   "x": 150,
+   "y": 225,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F1_tec": {
+   "name": "Toilets (East wing)",
+   "floor": 1,
+   "x": 1165,
+   "y": 235,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F1_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 1,
+   "x": 144,
+   "y": 347,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F1_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 1,
+   "x": 1154,
+   "y": 347,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F1_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 1,
+   "x": 657,
+   "y": 274,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F1_liftC": {
+   "name": "1st Floor Lift",
+   "floor": 1,
+   "x": 695,
+   "y": 303,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F1_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 1,
+   "x": 142,
+   "y": 325,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F1_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 1,
+   "x": 1170,
+   "y": 315,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F2_c0": {
+   "name": "",
+   "floor": 2,
+   "x": 262,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c1": {
+   "name": "",
+   "floor": 2,
+   "x": 289,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c2": {
+   "name": "",
+   "floor": 2,
+   "x": 378,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c3": {
+   "name": "",
+   "floor": 2,
+   "x": 495,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c4": {
+   "name": "",
+   "floor": 2,
+   "x": 588,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c5": {
+   "name": "",
+   "floor": 2,
+   "x": 661,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c6": {
+   "name": "",
+   "floor": 2,
+   "x": 727,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c7": {
+   "name": "",
+   "floor": 2,
+   "x": 827,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c8": {
+   "name": "",
+   "floor": 2,
+   "x": 837,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c9": {
+   "name": "",
+   "floor": 2,
+   "x": 952,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c10": {
+   "name": "",
+   "floor": 2,
+   "x": 1034,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c11": {
+   "name": "",
+   "floor": 2,
+   "x": 1075,
+   "y": 226,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c12": {
+   "name": "",
+   "floor": 2,
+   "x": 262,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c13": {
+   "name": "",
+   "floor": 2,
+   "x": 289,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c14": {
+   "name": "",
+   "floor": 2,
+   "x": 373,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c15": {
+   "name": "",
+   "floor": 2,
+   "x": 455,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c16": {
+   "name": "",
+   "floor": 2,
+   "x": 539,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c17": {
+   "name": "",
+   "floor": 2,
+   "x": 588,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c18": {
+   "name": "",
+   "floor": 2,
+   "x": 662,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c19": {
+   "name": "",
+   "floor": 2,
+   "x": 727,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c20": {
+   "name": "",
+   "floor": 2,
+   "x": 785,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c21": {
+   "name": "",
+   "floor": 2,
+   "x": 869,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c22": {
+   "name": "",
+   "floor": 2,
+   "x": 952,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c23": {
+   "name": "",
+   "floor": 2,
+   "x": 1035,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c24": {
+   "name": "",
+   "floor": 2,
+   "x": 1075,
+   "y": 353,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c25": {
+   "name": "",
+   "floor": 2,
+   "x": 262,
+   "y": 286,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c26": {
+   "name": "",
+   "floor": 2,
+   "x": 262,
+   "y": 344,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c27": {
+   "name": "",
+   "floor": 2,
+   "x": 727,
+   "y": 269,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c28": {
+   "name": "",
+   "floor": 2,
+   "x": 1075,
+   "y": 290,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c29": {
+   "name": "",
+   "floor": 2,
+   "x": 1075,
+   "y": 345,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c30": {
+   "name": "",
+   "floor": 2,
+   "x": 195,
+   "y": 286,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_c31": {
+   "name": "",
+   "floor": 2,
+   "x": 1117,
+   "y": 290,
+   "tags": [],
+   "hidden": true
+  },
+  "F2_202": {
+   "name": "Computer Centre (202)",
+   "floor": 2,
+   "x": 495,
+   "y": 259,
+   "tags": [
+    "computer",
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_203A": {
+   "name": "Project Lab (203A)",
+   "floor": 2,
+   "x": 289,
+   "y": 136,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_203": {
+   "name": "Language Lab (203)",
+   "floor": 2,
+   "x": 378,
+   "y": 136,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_204": {
+   "name": " First Year HOD & Dept. Office (204)",
+   "floor": 2,
+   "x": 208,
+   "y": 184,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F2_207": {
+   "name": "Faculty Room (207)",
+   "floor": 2,
+   "x": 207,
+   "y": 344,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F2_208": {
+   "name": "CO Class Room 4 (208)",
+   "floor": 2,
+   "x": 289,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_209": {
+   "name": "First Year Class Room 1 (209)",
+   "floor": 2,
+   "x": 373,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_210": {
+   "name": "Tutorial Room (210)",
+   "floor": 2,
+   "x": 455,
+   "y": 395,
+   "tags": [],
+   "hidden": false
+  },
+  "F2_211": {
+   "name": "First Year Class Room 3 (211)",
+   "floor": 2,
+   "x": 539,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_212": {
+   "name": "Drawing Hall (212)",
+   "floor": 2,
+   "x": 662,
+   "y": 392,
+   "tags": [
+    "hall"
+   ],
+   "hidden": false
+  },
+  "F2_213": {
+   "name": "Reading Room (213)",
+   "floor": 2,
+   "x": 827,
+   "y": 241,
+   "tags": [
+    "library"
+   ],
+   "hidden": false
+  },
+  "F2_OUT": {
+   "name": "Outdoor Reading Area",
+   "floor": 2,
+   "x": 837,
+   "y": 143,
+   "tags": [
+    "library"
+   ],
+   "hidden": false
+  },
+  "F2_214": {
+   "name": "ELX Lab (214)",
+   "floor": 2,
+   "x": 952,
+   "y": 136,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_215": {
+   "name": "Physics Lab (215)",
+   "floor": 2,
+   "x": 1034,
+   "y": 136,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_216": {
+   "name": "Chemistry Lab (216)",
+   "floor": 2,
+   "x": 1115,
+   "y": 180,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_219": {
+   "name": "IQAC Cell (219)",
+   "floor": 2,
+   "x": 1117,
+   "y": 345,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F2_220": {
+   "name": "First Year Classroom (220)",
+   "floor": 2,
+   "x": 1035,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_221": {
+   "name": "FE Lab 3 (221)",
+   "floor": 2,
+   "x": 952,
+   "y": 395,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F2_222": {
+   "name": "First Year Classroom 4 (222)",
+   "floor": 2,
+   "x": 869,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_223": {
+   "name": "First Year Class Room 5 (223)",
+   "floor": 2,
+   "x": 785,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F2_twc": {
+   "name": "Toilets (West wing)",
+   "floor": 2,
+   "x": 132,
+   "y": 190,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F2_tec": {
+   "name": "Toilets (East wing)",
+   "floor": 2,
+   "x": 1190,
+   "y": 190,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F2_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 2,
+   "x": 143,
+   "y": 316,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F2_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 2,
+   "x": 1180,
+   "y": 316,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F2_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 2,
+   "x": 661,
+   "y": 241,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F2_liftC": {
+   "name": "2nd Floor Lift",
+   "floor": 2,
+   "x": 700,
+   "y": 269,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F2_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 2,
+   "x": 122,
+   "y": 297,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F2_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 2,
+   "x": 1194,
+   "y": 288,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F3_c0": {
+   "name": "",
+   "floor": 3,
+   "x": 263,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c1": {
+   "name": "",
+   "floor": 3,
+   "x": 294,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c2": {
+   "name": "",
+   "floor": 3,
+   "x": 381,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c3": {
+   "name": "",
+   "floor": 3,
+   "x": 466,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c4": {
+   "name": "",
+   "floor": 3,
+   "x": 553,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c5": {
+   "name": "",
+   "floor": 3,
+   "x": 600,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c6": {
+   "name": "",
+   "floor": 3,
+   "x": 635,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c7": {
+   "name": "",
+   "floor": 3,
+   "x": 680,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c8": {
+   "name": "",
+   "floor": 3,
+   "x": 723,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c9": {
+   "name": "",
+   "floor": 3,
+   "x": 745,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c10": {
+   "name": "",
+   "floor": 3,
+   "x": 807,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c11": {
+   "name": "",
+   "floor": 3,
+   "x": 896,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c12": {
+   "name": "",
+   "floor": 3,
+   "x": 945,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c13": {
+   "name": "",
+   "floor": 3,
+   "x": 979,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c14": {
+   "name": "",
+   "floor": 3,
+   "x": 1065,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c15": {
+   "name": "",
+   "floor": 3,
+   "x": 1105,
+   "y": 240,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c16": {
+   "name": "",
+   "floor": 3,
+   "x": 263,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c17": {
+   "name": "",
+   "floor": 3,
+   "x": 295,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c18": {
+   "name": "",
+   "floor": 3,
+   "x": 381,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c19": {
+   "name": "",
+   "floor": 3,
+   "x": 425,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c20": {
+   "name": "",
+   "floor": 3,
+   "x": 600,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c21": {
+   "name": "",
+   "floor": 3,
+   "x": 680,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c22": {
+   "name": "",
+   "floor": 3,
+   "x": 745,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c23": {
+   "name": "",
+   "floor": 3,
+   "x": 765,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c24": {
+   "name": "",
+   "floor": 3,
+   "x": 935,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c25": {
+   "name": "",
+   "floor": 3,
+   "x": 945,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c26": {
+   "name": "",
+   "floor": 3,
+   "x": 979,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c27": {
+   "name": "",
+   "floor": 3,
+   "x": 1065,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c28": {
+   "name": "",
+   "floor": 3,
+   "x": 1105,
+   "y": 384,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c29": {
+   "name": "",
+   "floor": 3,
+   "x": 263,
+   "y": 296,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c30": {
+   "name": "",
+   "floor": 3,
+   "x": 263,
+   "y": 356,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c31": {
+   "name": "",
+   "floor": 3,
+   "x": 745,
+   "y": 286,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c32": {
+   "name": "",
+   "floor": 3,
+   "x": 1105,
+   "y": 305,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c33": {
+   "name": "",
+   "floor": 3,
+   "x": 1105,
+   "y": 356,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c34": {
+   "name": "",
+   "floor": 3,
+   "x": 204,
+   "y": 296,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_c35": {
+   "name": "",
+   "floor": 3,
+   "x": 1158,
+   "y": 305,
+   "tags": [],
+   "hidden": true
+  },
+  "F3_305": {
+   "name": "Digital Electronics Lab (305)",
+   "floor": 3,
+   "x": 294,
+   "y": 147,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_304": {
+   "name": "Software Lab (304)",
+   "floor": 3,
+   "x": 381,
+   "y": 147,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_303": {
+   "name": "Programming Lab (303)",
+   "floor": 3,
+   "x": 466,
+   "y": 199,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_302": {
+   "name": "Network Lab (302)",
+   "floor": 3,
+   "x": 553,
+   "y": 198,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_301B": {
+   "name": "Project Lab (301B)",
+   "floor": 3,
+   "x": 635,
+   "y": 153,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_301A": {
+   "name": "Database Lab (301A)",
+   "floor": 3,
+   "x": 723,
+   "y": 153,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_313": {
+   "name": "Siemens LV Switch Gear Lab (313)",
+   "floor": 3,
+   "x": 807,
+   "y": 198,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_314": {
+   "name": "Siemens Drive Lab (314)",
+   "floor": 3,
+   "x": 896,
+   "y": 198,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_315": {
+   "name": "Siemens Automotive Lab (315)",
+   "floor": 3,
+   "x": 979,
+   "y": 147,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_316": {
+   "name": "Bosch Auto Electrical Lab (316)",
+   "floor": 3,
+   "x": 1065,
+   "y": 147,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_317": {
+   "name": "Siemens Mechatronics Lab (317)",
+   "floor": 3,
+   "x": 1150,
+   "y": 191,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F3_306": {
+   "name": " Computer Dept HOD Office (306)",
+   "floor": 3,
+   "x": 212,
+   "y": 191,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F3_309": {
+   "name": "Computer Class Room 1 (309)",
+   "floor": 3,
+   "x": 212,
+   "y": 356,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F3_310": {
+   "name": "Computer Class Room 2 (310)",
+   "floor": 3,
+   "x": 295,
+   "y": 406,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F3_311": {
+   "name": "Computer Class Room 3 (311)",
+   "floor": 3,
+   "x": 381,
+   "y": 406,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F3_312": {
+   "name": "LCS Seminar Hall (312)",
+   "floor": 3,
+   "x": 680,
+   "y": 410,
+   "tags": [
+    "seminar"
+   ],
+   "hidden": false
+  },
+  "F3_320": {
+   "name": "Training & Placement (320)",
+   "floor": 3,
+   "x": 1150,
+   "y": 356,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F3_321": {
+   "name": "Training & Placement (321)",
+   "floor": 3,
+   "x": 1065,
+   "y": 406,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F3_322": {
+   "name": "Computer Classroom 4 (322)",
+   "floor": 3,
+   "x": 979,
+   "y": 406,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F3_323": {
+   "name": "Open Area (323)",
+   "floor": 3,
+   "x": 477,
+   "y": 340,
+   "tags": [],
+   "hidden": false
+  },
+  "F3_LNGW": {
+   "name": "Students Lounge (West)",
+   "floor": 3,
+   "x": 512,
+   "y": 463,
+   "tags": [
+    "lounge"
+   ],
+   "hidden": false
+  },
+  "F3_LNGE": {
+   "name": "Students Lounge (East)",
+   "floor": 3,
+   "x": 856,
+   "y": 463,
+   "tags": [
+    "lounge"
+   ],
+   "hidden": false
+  },
+  "F3_twc": {
+   "name": "Toilets (West wing)",
+   "floor": 3,
+   "x": 135,
+   "y": 205,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F3_tec": {
+   "name": "Toilets (East wing)",
+   "floor": 3,
+   "x": 1225,
+   "y": 205,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F3_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 3,
+   "x": 126,
+   "y": 333,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F3_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 3,
+   "x": 1234,
+   "y": 333,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F3_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 3,
+   "x": 680,
+   "y": 259,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F3_liftC": {
+   "name": "3rd Floor Lift",
+   "floor": 3,
+   "x": 720,
+   "y": 286,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F3_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 3,
+   "x": 122,
+   "y": 300,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F3_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 3,
+   "x": 1228,
+   "y": 305,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F4_c0": {
+   "name": "",
+   "floor": 4,
+   "x": 285,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c1": {
+   "name": "",
+   "floor": 4,
+   "x": 319,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c2": {
+   "name": "",
+   "floor": 4,
+   "x": 399,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c3": {
+   "name": "",
+   "floor": 4,
+   "x": 425,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c4": {
+   "name": "",
+   "floor": 4,
+   "x": 478,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c5": {
+   "name": "",
+   "floor": 4,
+   "x": 479,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c6": {
+   "name": "",
+   "floor": 4,
+   "x": 558,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c7": {
+   "name": "",
+   "floor": 4,
+   "x": 560,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c8": {
+   "name": "",
+   "floor": 4,
+   "x": 605,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c9": {
+   "name": "",
+   "floor": 4,
+   "x": 676,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c10": {
+   "name": "",
+   "floor": 4,
+   "x": 699,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c11": {
+   "name": "",
+   "floor": 4,
+   "x": 745,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c12": {
+   "name": "",
+   "floor": 4,
+   "x": 793,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c13": {
+   "name": "",
+   "floor": 4,
+   "x": 796,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c14": {
+   "name": "",
+   "floor": 4,
+   "x": 874,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c15": {
+   "name": "",
+   "floor": 4,
+   "x": 925,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c16": {
+   "name": "",
+   "floor": 4,
+   "x": 954,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c17": {
+   "name": "",
+   "floor": 4,
+   "x": 1033,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c18": {
+   "name": "",
+   "floor": 4,
+   "x": 1065,
+   "y": 253,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c19": {
+   "name": "",
+   "floor": 4,
+   "x": 285,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c20": {
+   "name": "",
+   "floor": 4,
+   "x": 320,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c21": {
+   "name": "",
+   "floor": 4,
+   "x": 400,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c22": {
+   "name": "",
+   "floor": 4,
+   "x": 425,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c23": {
+   "name": "",
+   "floor": 4,
+   "x": 439,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c24": {
+   "name": "",
+   "floor": 4,
+   "x": 601,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c25": {
+   "name": "",
+   "floor": 4,
+   "x": 605,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c26": {
+   "name": "",
+   "floor": 4,
+   "x": 634,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c27": {
+   "name": "",
+   "floor": 4,
+   "x": 714,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c28": {
+   "name": "",
+   "floor": 4,
+   "x": 745,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c29": {
+   "name": "",
+   "floor": 4,
+   "x": 758,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c30": {
+   "name": "",
+   "floor": 4,
+   "x": 916,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c31": {
+   "name": "",
+   "floor": 4,
+   "x": 925,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c32": {
+   "name": "",
+   "floor": 4,
+   "x": 954,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c33": {
+   "name": "",
+   "floor": 4,
+   "x": 1034,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c34": {
+   "name": "",
+   "floor": 4,
+   "x": 1065,
+   "y": 376,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c35": {
+   "name": "",
+   "floor": 4,
+   "x": 285,
+   "y": 315,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c36": {
+   "name": "",
+   "floor": 4,
+   "x": 285,
+   "y": 364,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c37": {
+   "name": "",
+   "floor": 4,
+   "x": 745,
+   "y": 298,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c38": {
+   "name": "",
+   "floor": 4,
+   "x": 1065,
+   "y": 315,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c39": {
+   "name": "",
+   "floor": 4,
+   "x": 1065,
+   "y": 364,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c40": {
+   "name": "",
+   "floor": 4,
+   "x": 244,
+   "y": 315,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_c41": {
+   "name": "",
+   "floor": 4,
+   "x": 1111,
+   "y": 315,
+   "tags": [],
+   "hidden": true
+  },
+  "F4_407": {
+   "name": "ADE & PE Lab (407)",
+   "floor": 4,
+   "x": 319,
+   "y": 170,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_406": {
+   "name": "FMA & EMI Lab (406)",
+   "floor": 4,
+   "x": 399,
+   "y": 170,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_404": {
+   "name": "C.S. & S.G.P. Lab (404)",
+   "floor": 4,
+   "x": 478,
+   "y": 170,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_402": {
+   "name": "Simulation Lab (402)",
+   "floor": 4,
+   "x": 560,
+   "y": 170,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_401": {
+   "name": "Electrical Machines Lab (401)",
+   "floor": 4,
+   "x": 699,
+   "y": 168,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_401B": {
+   "name": "MST & HVE Lab (401B)",
+   "floor": 4,
+   "x": 793,
+   "y": 188,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_416": {
+   "name": "AIDS Classroom (416)",
+   "floor": 4,
+   "x": 874,
+   "y": 170,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F4_418": {
+   "name": " AIDS Classroom (418)",
+   "floor": 4,
+   "x": 954,
+   "y": 170,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F4_419": {
+   "name": "Machine Learning Lab (419)",
+   "floor": 4,
+   "x": 1033,
+   "y": 170,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_408": {
+   "name": " Electrical H.O.D. & Dept. Office (408)",
+   "floor": 4,
+   "x": 243,
+   "y": 211,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F4_420": {
+   "name": "AI & DS HoD Cabin (420)",
+   "floor": 4,
+   "x": 1113,
+   "y": 211,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F4_405": {
+   "name": "Project Lab (405)",
+   "floor": 4,
+   "x": 479,
+   "y": 286,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_403": {
+   "name": "BEE Lab (403)",
+   "floor": 4,
+   "x": 558,
+   "y": 288,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_415": {
+   "name": "Open Source Lab (415)",
+   "floor": 4,
+   "x": 796,
+   "y": 286,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_417": {
+   "name": "Project Lab (417)",
+   "floor": 4,
+   "x": 874,
+   "y": 286,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_411": {
+   "name": "Electrical Class Room 1 (411)",
+   "floor": 4,
+   "x": 243,
+   "y": 364,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F4_412": {
+   "name": "Electrical Class Room 2 (412)",
+   "floor": 4,
+   "x": 320,
+   "y": 410,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F4_413": {
+   "name": "Electrical Class Room 3 (413)",
+   "floor": 4,
+   "x": 400,
+   "y": 411,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F4_414A": {
+   "name": "AEDC & PLC Lab (414A)",
+   "floor": 4,
+   "x": 634,
+   "y": 415,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_414": {
+   "name": "Student Cell & Faculty Room (414)",
+   "floor": 4,
+   "x": 714,
+   "y": 415,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F4_425": {
+   "name": "DS Lab (425)",
+   "floor": 4,
+   "x": 954,
+   "y": 411,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_424": {
+   "name": "A.I. Lab (424)",
+   "floor": 4,
+   "x": 1034,
+   "y": 411,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_423": {
+   "name": "Data Structure Lab (423)",
+   "floor": 4,
+   "x": 1113,
+   "y": 364,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F4_twc": {
+   "name": "Toilets (West wing)",
+   "floor": 4,
+   "x": 167,
+   "y": 225,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F4_tec": {
+   "name": "Toilets (East wing)",
+   "floor": 4,
+   "x": 1185,
+   "y": 235,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F4_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 4,
+   "x": 163,
+   "y": 342,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F4_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 4,
+   "x": 1190,
+   "y": 342,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F4_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 4,
+   "x": 676,
+   "y": 274,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F4_liftC": {
+   "name": "4th Floor Lift",
+   "floor": 4,
+   "x": 713,
+   "y": 298,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F4_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 4,
+   "x": 159,
+   "y": 313,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F4_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 4,
+   "x": 1185,
+   "y": 317,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F5_c0": {
+   "name": "",
+   "floor": 5,
+   "x": 240,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c1": {
+   "name": "",
+   "floor": 5,
+   "x": 269,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c2": {
+   "name": "",
+   "floor": 5,
+   "x": 353,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c3": {
+   "name": "",
+   "floor": 5,
+   "x": 392,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c4": {
+   "name": "",
+   "floor": 5,
+   "x": 437,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c5": {
+   "name": "",
+   "floor": 5,
+   "x": 438,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c6": {
+   "name": "",
+   "floor": 5,
+   "x": 522,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c7": {
+   "name": "",
+   "floor": 5,
+   "x": 578,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c8": {
+   "name": "",
+   "floor": 5,
+   "x": 599,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c9": {
+   "name": "",
+   "floor": 5,
+   "x": 648,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c10": {
+   "name": "",
+   "floor": 5,
+   "x": 722,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c11": {
+   "name": "",
+   "floor": 5,
+   "x": 773,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c12": {
+   "name": "",
+   "floor": 5,
+   "x": 774,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c13": {
+   "name": "",
+   "floor": 5,
+   "x": 856,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c14": {
+   "name": "",
+   "floor": 5,
+   "x": 857,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c15": {
+   "name": "",
+   "floor": 5,
+   "x": 910,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c16": {
+   "name": "",
+   "floor": 5,
+   "x": 942,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c17": {
+   "name": "",
+   "floor": 5,
+   "x": 1025,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c18": {
+   "name": "",
+   "floor": 5,
+   "x": 1062,
+   "y": 230,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c19": {
+   "name": "",
+   "floor": 5,
+   "x": 240,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c20": {
+   "name": "",
+   "floor": 5,
+   "x": 269,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c21": {
+   "name": "",
+   "floor": 5,
+   "x": 354,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c22": {
+   "name": "",
+   "floor": 5,
+   "x": 392,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c23": {
+   "name": "",
+   "floor": 5,
+   "x": 438,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c24": {
+   "name": "",
+   "floor": 5,
+   "x": 522,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c25": {
+   "name": "",
+   "floor": 5,
+   "x": 523,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c26": {
+   "name": "",
+   "floor": 5,
+   "x": 578,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c27": {
+   "name": "",
+   "floor": 5,
+   "x": 651,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c28": {
+   "name": "",
+   "floor": 5,
+   "x": 722,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c29": {
+   "name": "",
+   "floor": 5,
+   "x": 773,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c30": {
+   "name": "",
+   "floor": 5,
+   "x": 856,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c31": {
+   "name": "",
+   "floor": 5,
+   "x": 910,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c32": {
+   "name": "",
+   "floor": 5,
+   "x": 942,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c33": {
+   "name": "",
+   "floor": 5,
+   "x": 1026,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c34": {
+   "name": "",
+   "floor": 5,
+   "x": 1062,
+   "y": 360,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c35": {
+   "name": "",
+   "floor": 5,
+   "x": 240,
+   "y": 292,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c36": {
+   "name": "",
+   "floor": 5,
+   "x": 240,
+   "y": 346,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c37": {
+   "name": "",
+   "floor": 5,
+   "x": 722,
+   "y": 275,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c38": {
+   "name": "",
+   "floor": 5,
+   "x": 1062,
+   "y": 235,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c39": {
+   "name": "",
+   "floor": 5,
+   "x": 1062,
+   "y": 296,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c40": {
+   "name": "",
+   "floor": 5,
+   "x": 1062,
+   "y": 358,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c41": {
+   "name": "",
+   "floor": 5,
+   "x": 174,
+   "y": 292,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_c42": {
+   "name": "",
+   "floor": 5,
+   "x": 1110,
+   "y": 296,
+   "tags": [],
+   "hidden": true
+  },
+  "F5_506": {
+   "name": "MQC & MET. Lab (506)",
+   "floor": 5,
+   "x": 269,
+   "y": 141,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_505": {
+   "name": "MAP & Mechatronics Lab (505)",
+   "floor": 5,
+   "x": 353,
+   "y": 141,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_503": {
+   "name": "A&R Computer Lab (503)",
+   "floor": 5,
+   "x": 437,
+   "y": 141,
+   "tags": [
+    "computer",
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_501": {
+   "name": "Design Lab & TOM Lab (501)",
+   "floor": 5,
+   "x": 599,
+   "y": 142,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_517": {
+   "name": "CAD Lab (517)",
+   "floor": 5,
+   "x": 773,
+   "y": 140,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_519": {
+   "name": "HT Lab (519)",
+   "floor": 5,
+   "x": 856,
+   "y": 141,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_521": {
+   "name": "Turbo Machine & RAC Lab (521)",
+   "floor": 5,
+   "x": 942,
+   "y": 141,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_522": {
+   "name": "F.M.-I Lab (522)",
+   "floor": 5,
+   "x": 1025,
+   "y": 141,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_507": {
+   "name": "AR HOD Cabin (507)",
+   "floor": 5,
+   "x": 187,
+   "y": 184,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F5_523": {
+   "name": "Academic Dean Cabin (523)",
+   "floor": 5,
+   "x": 1088,
+   "y": 183,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F5_HODE": {
+   "name": "Mechanical HOD Cabin & Faculty/Meeting Room",
+   "floor": 5,
+   "x": 1118,
+   "y": 235,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F5_504": {
+   "name": "Industrial ELX. Lab (504)",
+   "floor": 5,
+   "x": 438,
+   "y": 264,
+   "tags": [
+    "lab"
+   ],
+   "hidden": false
+  },
+  "F5_502": {
+   "name": "Tutorial Room (502)",
+   "floor": 5,
+   "x": 522,
+   "y": 257,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_515": {
+   "name": "Tutorial Room (515)",
+   "floor": 5,
+   "x": 522,
+   "y": 311,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_518": {
+   "name": "Makers Space (518)",
+   "floor": 5,
+   "x": 774,
+   "y": 263,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_520": {
+   "name": "Department Library (520)",
+   "floor": 5,
+   "x": 857,
+   "y": 264,
+   "tags": [
+    "library"
+   ],
+   "hidden": false
+  },
+  "F5_510": {
+   "name": "Student Cells & Faculty Room (510)",
+   "floor": 5,
+   "x": 187,
+   "y": 346,
+   "tags": [
+    "office"
+   ],
+   "hidden": false
+  },
+  "F5_511": {
+   "name": "AR Classroom (511)",
+   "floor": 5,
+   "x": 269,
+   "y": 395,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_512": {
+   "name": "AR Classroom (512)",
+   "floor": 5,
+   "x": 354,
+   "y": 396,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_513": {
+   "name": "AR Classroom (513)",
+   "floor": 5,
+   "x": 438,
+   "y": 396,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_514": {
+   "name": "AR Classroom (514)",
+   "floor": 5,
+   "x": 523,
+   "y": 396,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_516": {
+   "name": "Seminar Hall (516)",
+   "floor": 5,
+   "x": 651,
+   "y": 403,
+   "tags": [
+    "seminar"
+   ],
+   "hidden": false
+  },
+  "F5_529": {
+   "name": "Mechanical Class Room 2 (529)",
+   "floor": 5,
+   "x": 773,
+   "y": 398,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_528": {
+   "name": "Mechanical Class Room 1 (528)",
+   "floor": 5,
+   "x": 856,
+   "y": 396,
+   "tags": [
+    "classroom"
+   ],
+   "hidden": false
+  },
+  "F5_527": {
+   "name": "Stacking Room (527)",
+   "floor": 5,
+   "x": 942,
+   "y": 396,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_526A": {
+   "name": "Yoga Room (526A)",
+   "floor": 5,
+   "x": 1026,
+   "y": 395,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_526": {
+   "name": "Boys Common Room (526)",
+   "floor": 5,
+   "x": 1113,
+   "y": 358,
+   "tags": [],
+   "hidden": false
+  },
+  "F5_twc": {
+   "name": "Toilets (West wing)",
+   "floor": 5,
+   "x": 110,
+   "y": 200,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F5_tec": {
+   "name": "Toilets (East wing)",
+   "floor": 5,
+   "x": 1185,
+   "y": 200,
+   "tags": [
+    "toilet"
+   ],
+   "hidden": false
+  },
+  "F5_stairW": {
+   "name": "Stairs (West wing, near washrooms)",
+   "floor": 5,
+   "x": 104,
+   "y": 323,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F5_stairE": {
+   "name": "Stairs (East wing, near washrooms)",
+   "floor": 5,
+   "x": 1192,
+   "y": 323,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F5_stairC": {
+   "name": "Stairs (Centre)",
+   "floor": 5,
+   "x": 648,
+   "y": 247,
+   "tags": [
+    "stairs"
+   ],
+   "hidden": false
+  },
+  "F5_liftC": {
+   "name": "5th Floor Lift",
+   "floor": 5,
+   "x": 687,
+   "y": 275,
+   "tags": [
+    "lift"
+   ],
+   "hidden": false
+  },
+  "F5_exitW": {
+   "name": "Emergency Exit (West)",
+   "floor": 5,
+   "x": 100,
+   "y": 292,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  },
+  "F5_exitE": {
+   "name": "Emergency Exit (East)",
+   "floor": 5,
+   "x": 1188,
+   "y": 296,
+   "tags": [
+    "exit"
+   ],
+   "hidden": false
+  }
+ },
+ "edges": [
+  [
+   "F0_c0",
+   "F0_c1",
+   4.2,
+   "walk"
+  ],
+  [
+   "F0_c1",
+   "F0_c2",
+   7.7,
+   "walk"
+  ],
+  [
+   "F0_c2",
+   "F0_c3",
+   7.4,
+   "walk"
+  ],
+  [
+   "F0_c3",
+   "F0_c4",
+   0.4,
+   "walk"
+  ],
+  [
+   "F0_c4",
+   "F0_c5",
+   6.2,
+   "walk"
+  ],
+  [
+   "F0_c5",
+   "F0_c6",
+   3.5,
+   "walk"
+  ],
+  [
+   "F0_c6",
+   "F0_c7",
+   5.5,
+   "walk"
+  ],
+  [
+   "F0_c7",
+   "F0_c8",
+   0.1,
+   "walk"
+  ],
+  [
+   "F0_c8",
+   "F0_c9",
+   4.7,
+   "walk"
+  ],
+  [
+   "F0_c9",
+   "F0_c10",
+   5.9,
+   "walk"
+  ],
+  [
+   "F0_c10",
+   "F0_c11",
+   1.2,
+   "walk"
+  ],
+  [
+   "F0_c11",
+   "F0_c12",
+   0.7,
+   "walk"
+  ],
+  [
+   "F0_c12",
+   "F0_c13",
+   6.2,
+   "walk"
+  ],
+  [
+   "F0_c13",
+   "F0_c14",
+   3.4,
+   "walk"
+  ],
+  [
+   "F0_c14",
+   "F0_c15",
+   0.9,
+   "walk"
+  ],
+  [
+   "F0_c15",
+   "F0_c16",
+   1.3,
+   "walk"
+  ],
+  [
+   "F0_c16",
+   "F0_c17",
+   6.3,
+   "walk"
+  ],
+  [
+   "F0_c17",
+   "F0_c18",
+   0.4,
+   "walk"
+  ],
+  [
+   "F0_c18",
+   "F0_c19",
+   5.2,
+   "walk"
+  ],
+  [
+   "F0_c19",
+   "F0_c20",
+   10.1,
+   "walk"
+  ],
+  [
+   "F0_c20",
+   "F0_c21",
+   7.8,
+   "walk"
+  ],
+  [
+   "F0_c21",
+   "F0_c22",
+   3.3,
+   "walk"
+  ],
+  [
+   "F0_c9",
+   "F0_c23",
+   9.0,
+   "walk"
+  ],
+  [
+   "F0_c23",
+   "F0_c24",
+   2.9,
+   "walk"
+  ],
+  [
+   "F0_c13",
+   "F0_c25",
+   4.4,
+   "walk"
+  ],
+  [
+   "F0_c25",
+   "F0_c26",
+   3.3,
+   "walk"
+  ],
+  [
+   "F0_c26",
+   "F0_c27",
+   4.3,
+   "walk"
+  ],
+  [
+   "F0_c24",
+   "F0_c28",
+   4.9,
+   "walk"
+  ],
+  [
+   "F0_c28",
+   "F0_c29",
+   1.9,
+   "walk"
+  ],
+  [
+   "F0_c29",
+   "F0_c27",
+   7.2,
+   "walk"
+  ],
+  [
+   "F0_c28",
+   "F0_c30",
+   3.7,
+   "walk"
+  ],
+  [
+   "F0_c30",
+   "F0_c31",
+   1.0,
+   "walk"
+  ],
+  [
+   "F0_c31",
+   "F0_c32",
+   4.8,
+   "walk"
+  ],
+  [
+   "F0_c32",
+   "F0_c33",
+   5.0,
+   "walk"
+  ],
+  [
+   "F0_c33",
+   "F0_c34",
+   6.8,
+   "walk"
+  ],
+  [
+   "F0_c0",
+   "F0_c35",
+   2.6,
+   "walk"
+  ],
+  [
+   "F0_c35",
+   "F0_c36",
+   6.6,
+   "walk"
+  ],
+  [
+   "F0_c22",
+   "F0_c37",
+   1.1,
+   "walk"
+  ],
+  [
+   "F0_c37",
+   "F0_c38",
+   0.4,
+   "walk"
+  ],
+  [
+   "F0_c38",
+   "F0_c39",
+   4.4,
+   "walk"
+  ],
+  [
+   "F0_c39",
+   "F0_c40",
+   0.3,
+   "walk"
+  ],
+  [
+   "F0_c40",
+   "F0_c41",
+   2.4,
+   "walk"
+  ],
+  [
+   "F0_c41",
+   "F0_c42",
+   0.7,
+   "walk"
+  ],
+  [
+   "F0_c42",
+   "F0_c43",
+   7.6,
+   "walk"
+  ],
+  [
+   "F0_c43",
+   "F0_c44",
+   2.3,
+   "walk"
+  ],
+  [
+   "F0_c44",
+   "F0_c45",
+   0.8,
+   "walk"
+  ],
+  [
+   "F0_c19",
+   "F0_c46",
+   7.0,
+   "walk"
+  ],
+  [
+   "F0_c46",
+   "F0_c47",
+   3.4,
+   "walk"
+  ],
+  [
+   "F0_c47",
+   "F0_c48",
+   3.9,
+   "walk"
+  ],
+  [
+   "F0_c48",
+   "F0_c49",
+   3.8,
+   "walk"
+  ],
+  [
+   "F0_c49",
+   "F0_c50",
+   2.3,
+   "walk"
+  ],
+  [
+   "F0_c50",
+   "F0_c51",
+   0.5,
+   "walk"
+  ],
+  [
+   "F0_005a",
+   "F0_c1",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_005b",
+   "F0_c2",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_004",
+   "F0_c4",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_003",
+   "F0_c5",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_002B",
+   "F0_c6",
+   10.0,
+   "door"
+  ],
+  [
+   "F0_002A",
+   "F0_c8",
+   9.0,
+   "door"
+  ],
+  [
+   "F0_001",
+   "F0_c11",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_015",
+   "F0_c14",
+   5.4,
+   "door"
+  ],
+  [
+   "F0_016",
+   "F0_c16",
+   6.5,
+   "door"
+  ],
+  [
+   "F0_017",
+   "F0_c18",
+   9.1,
+   "door"
+  ],
+  [
+   "F0_018",
+   "F0_c20",
+   8.9,
+   "door"
+  ],
+  [
+   "F0_019",
+   "F0_c21",
+   1.3,
+   "door"
+  ],
+  [
+   "F0_020",
+   "F0_c37",
+   3.2,
+   "door"
+  ],
+  [
+   "F0_021",
+   "F0_c38",
+   6.4,
+   "door"
+  ],
+  [
+   "F0_007",
+   "F0_c35",
+   2.7,
+   "door"
+  ],
+  [
+   "F0_008",
+   "F0_c35",
+   6.0,
+   "door"
+  ],
+  [
+   "F0_006",
+   "F0_c3",
+   5.1,
+   "door"
+  ],
+  [
+   "F0_sports",
+   "F0_006",
+   17.6,
+   "walk"
+  ],
+  [
+   "F0_green",
+   "F0_006",
+   18.5,
+   "walk"
+  ],
+  [
+   "F0_kitchen",
+   "F0_009",
+   15.5,
+   "walk"
+  ],
+  [
+   "F0_009",
+   "F0_006",
+   13.9,
+   "walk"
+  ],
+  [
+   "F0_010D",
+   "F0_c7",
+   3.5,
+   "door"
+  ],
+  [
+   "F0_010C",
+   "F0_c23",
+   3.4,
+   "door"
+  ],
+  [
+   "F0_010",
+   "F0_c24",
+   5.7,
+   "door"
+  ],
+  [
+   "F0_010B",
+   "F0_c24",
+   6.8,
+   "door"
+  ],
+  [
+   "F0_010A",
+   "F0_c24",
+   11.7,
+   "door"
+  ],
+  [
+   "F0_011",
+   "F0_c31",
+   1.0,
+   "door"
+  ],
+  [
+   "F0_012",
+   "F0_c29",
+   5.4,
+   "door"
+  ],
+  [
+   "F0_013",
+   "F0_c10",
+   3.7,
+   "door"
+  ],
+  [
+   "F0_023",
+   "F0_c15",
+   3.6,
+   "door"
+  ],
+  [
+   "F0_025P",
+   "F0_c26",
+   5.4,
+   "door"
+  ],
+  [
+   "F0_025R",
+   "F0_c27",
+   3.6,
+   "door"
+  ],
+  [
+   "F0_025C",
+   "F0_c27",
+   8.1,
+   "door"
+  ],
+  [
+   "F0_022",
+   "F0_c39",
+   5.9,
+   "door"
+  ],
+  [
+   "F0_022A",
+   "F0_c42",
+   2.7,
+   "door"
+  ],
+  [
+   "F0_022B",
+   "F0_c46",
+   6.5,
+   "door"
+  ],
+  [
+   "F0_022C",
+   "F0_c17",
+   5.1,
+   "door"
+  ],
+  [
+   "F0_022D",
+   "F0_c47",
+   6.4,
+   "door"
+  ],
+  [
+   "F0_022E",
+   "F0_c48",
+   6.0,
+   "door"
+  ],
+  [
+   "F0_022F",
+   "F0_c49",
+   6.4,
+   "door"
+  ],
+  [
+   "F0_022G",
+   "F0_c50",
+   7.3,
+   "door"
+  ],
+  [
+   "F0_022H",
+   "F0_c44",
+   3.8,
+   "door"
+  ],
+  [
+   "F0_PL",
+   "F0_c43",
+   4.7,
+   "door"
+  ],
+  [
+   "F0_stairW",
+   "F0_c36",
+   4.4,
+   "door"
+  ],
+  [
+   "F0_stairE",
+   "F0_c41",
+   3.7,
+   "door"
+  ],
+  [
+   "F0_stairC",
+   "F0_c12",
+   2.5,
+   "door"
+  ],
+  [
+   "F0_liftC",
+   "F0_c25",
+   4.6,
+   "door"
+  ],
+  [
+   "F0_exitW",
+   "F0_c36",
+   8.3,
+   "door"
+  ],
+  [
+   "F0_exitC",
+   "F0_c30",
+   3.8,
+   "door"
+  ],
+  [
+   "F0_exitE",
+   "F0_c40",
+   5.5,
+   "door"
+  ],
+  [
+   "F0_dropoff",
+   "F0_c33",
+   1.0,
+   "door"
+  ],
+  [
+   "F0_gate",
+   "F0_c34",
+   1.0,
+   "door"
+  ],
+  [
+   "F1_c0",
+   "F1_c1",
+   1.7,
+   "walk"
+  ],
+  [
+   "F1_c1",
+   "F1_c2",
+   7.8,
+   "walk"
+  ],
+  [
+   "F1_c2",
+   "F1_c3",
+   2.8,
+   "walk"
+  ],
+  [
+   "F1_c3",
+   "F1_c4",
+   5.0,
+   "walk"
+  ],
+  [
+   "F1_c4",
+   "F1_c5",
+   0.1,
+   "walk"
+  ],
+  [
+   "F1_c5",
+   "F1_c6",
+   7.6,
+   "walk"
+  ],
+  [
+   "F1_c6",
+   "F1_c7",
+   0.1,
+   "walk"
+  ],
+  [
+   "F1_c7",
+   "F1_c8",
+   11.6,
+   "walk"
+  ],
+  [
+   "F1_c8",
+   "F1_c9",
+   3.7,
+   "walk"
+  ],
+  [
+   "F1_c9",
+   "F1_c10",
+   7.8,
+   "walk"
+  ],
+  [
+   "F1_c10",
+   "F1_c11",
+   7.6,
+   "walk"
+  ],
+  [
+   "F1_c11",
+   "F1_c12",
+   0.2,
+   "walk"
+  ],
+  [
+   "F1_c12",
+   "F1_c13",
+   4.9,
+   "walk"
+  ],
+  [
+   "F1_c13",
+   "F1_c14",
+   2.9,
+   "walk"
+  ],
+  [
+   "F1_c14",
+   "F1_c15",
+   7.7,
+   "walk"
+  ],
+  [
+   "F1_c15",
+   "F1_c16",
+   3.0,
+   "walk"
+  ],
+  [
+   "F1_c17",
+   "F1_c18",
+   2.1,
+   "walk"
+  ],
+  [
+   "F1_c18",
+   "F1_c19",
+   10.2,
+   "walk"
+  ],
+  [
+   "F1_c19",
+   "F1_c20",
+   1.3,
+   "walk"
+  ],
+  [
+   "F1_c20",
+   "F1_c21",
+   11.5,
+   "walk"
+  ],
+  [
+   "F1_c21",
+   "F1_c22",
+   0.9,
+   "walk"
+  ],
+  [
+   "F1_c22",
+   "F1_c23",
+   3.6,
+   "walk"
+  ],
+  [
+   "F1_c24",
+   "F1_c25",
+   3.8,
+   "walk"
+  ],
+  [
+   "F1_c25",
+   "F1_c26",
+   0.2,
+   "walk"
+  ],
+  [
+   "F1_c26",
+   "F1_c27",
+   7.9,
+   "walk"
+  ],
+  [
+   "F1_c27",
+   "F1_c28",
+   4.7,
+   "walk"
+  ],
+  [
+   "F1_c28",
+   "F1_c29",
+   3.0,
+   "walk"
+  ],
+  [
+   "F1_c29",
+   "F1_c30",
+   7.8,
+   "walk"
+  ],
+  [
+   "F1_c30",
+   "F1_c31",
+   2.8,
+   "walk"
+  ],
+  [
+   "F1_c0",
+   "F1_c32",
+   5.4,
+   "walk"
+  ],
+  [
+   "F1_c32",
+   "F1_c17",
+   6.1,
+   "walk"
+  ],
+  [
+   "F1_c3",
+   "F1_c19",
+   11.6,
+   "walk"
+  ],
+  [
+   "F1_c13",
+   "F1_c28",
+   11.6,
+   "walk"
+  ],
+  [
+   "F1_c16",
+   "F1_c33",
+   5.9,
+   "walk"
+  ],
+  [
+   "F1_c33",
+   "F1_c34",
+   5.0,
+   "walk"
+  ],
+  [
+   "F1_c34",
+   "F1_c31",
+   0.7,
+   "walk"
+  ],
+  [
+   "F1_c35",
+   "F1_c36",
+   0.7,
+   "walk"
+  ],
+  [
+   "F1_c36",
+   "F1_c32",
+   5.5,
+   "walk"
+  ],
+  [
+   "F1_c37",
+   "F1_c33",
+   5.0,
+   "walk"
+  ],
+  [
+   "F1_104",
+   "F1_c4",
+   9.4,
+   "door"
+  ],
+  [
+   "F1_102",
+   "F1_c7",
+   9.4,
+   "door"
+  ],
+  [
+   "F1_101",
+   "F1_c8",
+   9.4,
+   "door"
+  ],
+  [
+   "F1_116",
+   "F1_c10",
+   9.4,
+   "door"
+  ],
+  [
+   "F1_117",
+   "F1_c12",
+   9.4,
+   "door"
+  ],
+  [
+   "F1_119",
+   "F1_c14",
+   9.5,
+   "door"
+  ],
+  [
+   "F1_120",
+   "F1_c15",
+   9.5,
+   "door"
+  ],
+  [
+   "F1_106B",
+   "F1_c1",
+   8.2,
+   "door"
+  ],
+  [
+   "F1_106A",
+   "F1_c2",
+   7.9,
+   "door"
+  ],
+  [
+   "F1_121C",
+   "F1_c16",
+   8.0,
+   "door"
+  ],
+  [
+   "F1_107",
+   "F1_c0",
+   7.8,
+   "door"
+  ],
+  [
+   "F1_121A",
+   "F1_c16",
+   5.4,
+   "door"
+  ],
+  [
+   "F1_105",
+   "F1_c5",
+   4.4,
+   "door"
+  ],
+  [
+   "F1_103",
+   "F1_c6",
+   3.4,
+   "door"
+  ],
+  [
+   "F1_115",
+   "F1_c21",
+   4.9,
+   "door"
+  ],
+  [
+   "F1_118",
+   "F1_c11",
+   4.0,
+   "door"
+  ],
+  [
+   "F1_129",
+   "F1_c25",
+   5.3,
+   "door"
+  ],
+  [
+   "F1_110",
+   "F1_c36",
+   6.3,
+   "door"
+  ],
+  [
+   "F1_124",
+   "F1_c34",
+   5.7,
+   "door"
+  ],
+  [
+   "F1_111",
+   "F1_c18",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_112",
+   "F1_c20",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_114",
+   "F1_c22",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_128",
+   "F1_c26",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_127",
+   "F1_c27",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_126",
+   "F1_c29",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_125",
+   "F1_c30",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_twc",
+   "F1_c35",
+   12.0,
+   "door"
+  ],
+  [
+   "F1_tec",
+   "F1_c37",
+   11.9,
+   "door"
+  ],
+  [
+   "F1_stairW",
+   "F1_c35",
+   8.4,
+   "door"
+  ],
+  [
+   "F1_stairE",
+   "F1_c37",
+   7.1,
+   "door"
+  ],
+  [
+   "F1_stairC",
+   "F1_c8",
+   2.2,
+   "door"
+  ],
+  [
+   "F1_liftC",
+   "F1_c9",
+   5.0,
+   "door"
+  ],
+  [
+   "F1_exitW",
+   "F1_c35",
+   8.1,
+   "door"
+  ],
+  [
+   "F1_exitE",
+   "F1_c37",
+   8.2,
+   "door"
+  ],
+  [
+   "F2_c0",
+   "F2_c1",
+   2.6,
+   "walk"
+  ],
+  [
+   "F2_c1",
+   "F2_c2",
+   8.6,
+   "walk"
+  ],
+  [
+   "F2_c2",
+   "F2_c3",
+   11.4,
+   "walk"
+  ],
+  [
+   "F2_c3",
+   "F2_c4",
+   9.0,
+   "walk"
+  ],
+  [
+   "F2_c4",
+   "F2_c5",
+   7.1,
+   "walk"
+  ],
+  [
+   "F2_c5",
+   "F2_c6",
+   6.4,
+   "walk"
+  ],
+  [
+   "F2_c6",
+   "F2_c7",
+   9.7,
+   "walk"
+  ],
+  [
+   "F2_c7",
+   "F2_c8",
+   1.0,
+   "walk"
+  ],
+  [
+   "F2_c8",
+   "F2_c9",
+   11.2,
+   "walk"
+  ],
+  [
+   "F2_c9",
+   "F2_c10",
+   8.0,
+   "walk"
+  ],
+  [
+   "F2_c10",
+   "F2_c11",
+   4.0,
+   "walk"
+  ],
+  [
+   "F2_c12",
+   "F2_c13",
+   2.6,
+   "walk"
+  ],
+  [
+   "F2_c13",
+   "F2_c14",
+   8.2,
+   "walk"
+  ],
+  [
+   "F2_c14",
+   "F2_c15",
+   8.0,
+   "walk"
+  ],
+  [
+   "F2_c15",
+   "F2_c16",
+   8.2,
+   "walk"
+  ],
+  [
+   "F2_c16",
+   "F2_c17",
+   4.8,
+   "walk"
+  ],
+  [
+   "F2_c17",
+   "F2_c18",
+   7.2,
+   "walk"
+  ],
+  [
+   "F2_c18",
+   "F2_c19",
+   6.3,
+   "walk"
+  ],
+  [
+   "F2_c19",
+   "F2_c20",
+   5.6,
+   "walk"
+  ],
+  [
+   "F2_c20",
+   "F2_c21",
+   8.2,
+   "walk"
+  ],
+  [
+   "F2_c21",
+   "F2_c22",
+   8.1,
+   "walk"
+  ],
+  [
+   "F2_c22",
+   "F2_c23",
+   8.1,
+   "walk"
+  ],
+  [
+   "F2_c23",
+   "F2_c24",
+   3.9,
+   "walk"
+  ],
+  [
+   "F2_c0",
+   "F2_c25",
+   5.8,
+   "walk"
+  ],
+  [
+   "F2_c25",
+   "F2_c26",
+   5.6,
+   "walk"
+  ],
+  [
+   "F2_c26",
+   "F2_c12",
+   0.9,
+   "walk"
+  ],
+  [
+   "F2_c4",
+   "F2_c17",
+   12.3,
+   "walk"
+  ],
+  [
+   "F2_c6",
+   "F2_c27",
+   4.2,
+   "walk"
+  ],
+  [
+   "F2_c27",
+   "F2_c19",
+   8.2,
+   "walk"
+  ],
+  [
+   "F2_c11",
+   "F2_c28",
+   6.2,
+   "walk"
+  ],
+  [
+   "F2_c28",
+   "F2_c29",
+   5.3,
+   "walk"
+  ],
+  [
+   "F2_c29",
+   "F2_c24",
+   0.8,
+   "walk"
+  ],
+  [
+   "F2_c30",
+   "F2_c25",
+   6.5,
+   "walk"
+  ],
+  [
+   "F2_c31",
+   "F2_c28",
+   4.1,
+   "walk"
+  ],
+  [
+   "F2_202",
+   "F2_c3",
+   4.2,
+   "door"
+  ],
+  [
+   "F2_203A",
+   "F2_c1",
+   9.7,
+   "door"
+  ],
+  [
+   "F2_203",
+   "F2_c2",
+   9.7,
+   "door"
+  ],
+  [
+   "F2_204",
+   "F2_c0",
+   7.6,
+   "door"
+  ],
+  [
+   "F2_207",
+   "F2_c26",
+   6.3,
+   "door"
+  ],
+  [
+   "F2_208",
+   "F2_c13",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_209",
+   "F2_c14",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_210",
+   "F2_c15",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_211",
+   "F2_c16",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_212",
+   "F2_c18",
+   4.8,
+   "door"
+  ],
+  [
+   "F2_213",
+   "F2_c7",
+   2.5,
+   "door"
+  ],
+  [
+   "F2_OUT",
+   "F2_c8",
+   9.1,
+   "door"
+  ],
+  [
+   "F2_214",
+   "F2_c9",
+   9.7,
+   "door"
+  ],
+  [
+   "F2_215",
+   "F2_c10",
+   9.7,
+   "door"
+  ],
+  [
+   "F2_216",
+   "F2_c11",
+   6.9,
+   "door"
+  ],
+  [
+   "F2_219",
+   "F2_c29",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_220",
+   "F2_c23",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_221",
+   "F2_c22",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_222",
+   "F2_c21",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_223",
+   "F2_c20",
+   5.1,
+   "door"
+  ],
+  [
+   "F2_twc",
+   "F2_c30",
+   12.1,
+   "door"
+  ],
+  [
+   "F2_tec",
+   "F2_c11",
+   12.7,
+   "door"
+  ],
+  [
+   "F2_stairW",
+   "F2_c30",
+   6.8,
+   "door"
+  ],
+  [
+   "F2_stairE",
+   "F2_c31",
+   7.6,
+   "door"
+  ],
+  [
+   "F2_stairC",
+   "F2_c5",
+   2.5,
+   "door"
+  ],
+  [
+   "F2_liftC",
+   "F2_c27",
+   3.6,
+   "door"
+  ],
+  [
+   "F2_exitW",
+   "F2_c30",
+   8.2,
+   "door"
+  ],
+  [
+   "F2_exitE",
+   "F2_c31",
+   8.5,
+   "door"
+  ],
+  [
+   "F3_c0",
+   "F3_c1",
+   3.0,
+   "walk"
+  ],
+  [
+   "F3_c1",
+   "F3_c2",
+   8.4,
+   "walk"
+  ],
+  [
+   "F3_c2",
+   "F3_c3",
+   8.3,
+   "walk"
+  ],
+  [
+   "F3_c3",
+   "F3_c4",
+   8.4,
+   "walk"
+  ],
+  [
+   "F3_c4",
+   "F3_c5",
+   4.6,
+   "walk"
+  ],
+  [
+   "F3_c5",
+   "F3_c6",
+   3.4,
+   "walk"
+  ],
+  [
+   "F3_c6",
+   "F3_c7",
+   4.4,
+   "walk"
+  ],
+  [
+   "F3_c7",
+   "F3_c8",
+   4.2,
+   "walk"
+  ],
+  [
+   "F3_c8",
+   "F3_c9",
+   2.1,
+   "walk"
+  ],
+  [
+   "F3_c9",
+   "F3_c10",
+   6.0,
+   "walk"
+  ],
+  [
+   "F3_c10",
+   "F3_c11",
+   8.6,
+   "walk"
+  ],
+  [
+   "F3_c11",
+   "F3_c12",
+   4.8,
+   "walk"
+  ],
+  [
+   "F3_c12",
+   "F3_c13",
+   3.3,
+   "walk"
+  ],
+  [
+   "F3_c13",
+   "F3_c14",
+   8.3,
+   "walk"
+  ],
+  [
+   "F3_c14",
+   "F3_c15",
+   3.9,
+   "walk"
+  ],
+  [
+   "F3_c16",
+   "F3_c17",
+   3.1,
+   "walk"
+  ],
+  [
+   "F3_c17",
+   "F3_c18",
+   8.3,
+   "walk"
+  ],
+  [
+   "F3_c18",
+   "F3_c19",
+   4.3,
+   "walk"
+  ],
+  [
+   "F3_c20",
+   "F3_c21",
+   7.8,
+   "walk"
+  ],
+  [
+   "F3_c21",
+   "F3_c22",
+   6.3,
+   "walk"
+  ],
+  [
+   "F3_c22",
+   "F3_c23",
+   1.9,
+   "walk"
+  ],
+  [
+   "F3_c24",
+   "F3_c25",
+   1.0,
+   "walk"
+  ],
+  [
+   "F3_c25",
+   "F3_c26",
+   3.3,
+   "walk"
+  ],
+  [
+   "F3_c26",
+   "F3_c27",
+   8.3,
+   "walk"
+  ],
+  [
+   "F3_c27",
+   "F3_c28",
+   3.9,
+   "walk"
+  ],
+  [
+   "F3_c0",
+   "F3_c29",
+   5.4,
+   "walk"
+  ],
+  [
+   "F3_c29",
+   "F3_c30",
+   5.8,
+   "walk"
+  ],
+  [
+   "F3_c30",
+   "F3_c16",
+   2.7,
+   "walk"
+  ],
+  [
+   "F3_c5",
+   "F3_c20",
+   14.0,
+   "walk"
+  ],
+  [
+   "F3_c9",
+   "F3_c31",
+   4.5,
+   "walk"
+  ],
+  [
+   "F3_c31",
+   "F3_c22",
+   9.5,
+   "walk"
+  ],
+  [
+   "F3_c12",
+   "F3_c25",
+   14.0,
+   "walk"
+  ],
+  [
+   "F3_c15",
+   "F3_c32",
+   6.3,
+   "walk"
+  ],
+  [
+   "F3_c32",
+   "F3_c33",
+   5.0,
+   "walk"
+  ],
+  [
+   "F3_c33",
+   "F3_c28",
+   2.7,
+   "walk"
+  ],
+  [
+   "F3_c34",
+   "F3_c29",
+   5.7,
+   "walk"
+  ],
+  [
+   "F3_c35",
+   "F3_c32",
+   5.1,
+   "walk"
+  ],
+  [
+   "F3_305",
+   "F3_c1",
+   10.0,
+   "door"
+  ],
+  [
+   "F3_304",
+   "F3_c2",
+   10.0,
+   "door"
+  ],
+  [
+   "F3_303",
+   "F3_c3",
+   5.0,
+   "door"
+  ],
+  [
+   "F3_302",
+   "F3_c4",
+   5.1,
+   "door"
+  ],
+  [
+   "F3_301B",
+   "F3_c6",
+   9.4,
+   "door"
+  ],
+  [
+   "F3_301A",
+   "F3_c8",
+   9.4,
+   "door"
+  ],
+  [
+   "F3_313",
+   "F3_c10",
+   5.1,
+   "door"
+  ],
+  [
+   "F3_314",
+   "F3_c11",
+   5.1,
+   "door"
+  ],
+  [
+   "F3_315",
+   "F3_c13",
+   10.0,
+   "door"
+  ],
+  [
+   "F3_316",
+   "F3_c14",
+   10.0,
+   "door"
+  ],
+  [
+   "F3_317",
+   "F3_c15",
+   7.5,
+   "door"
+  ],
+  [
+   "F3_306",
+   "F3_c0",
+   7.9,
+   "door"
+  ],
+  [
+   "F3_309",
+   "F3_c30",
+   6.0,
+   "door"
+  ],
+  [
+   "F3_310",
+   "F3_c17",
+   3.1,
+   "door"
+  ],
+  [
+   "F3_311",
+   "F3_c18",
+   3.1,
+   "door"
+  ],
+  [
+   "F3_312",
+   "F3_c21",
+   3.5,
+   "door"
+  ],
+  [
+   "F3_320",
+   "F3_c33",
+   5.4,
+   "door"
+  ],
+  [
+   "F3_321",
+   "F3_c27",
+   3.1,
+   "door"
+  ],
+  [
+   "F3_322",
+   "F3_c26",
+   3.1,
+   "door"
+  ],
+  [
+   "F3_323",
+   "F3_c19",
+   7.6,
+   "door"
+  ],
+  [
+   "F3_LNGW",
+   "F3_c19",
+   12.4,
+   "door"
+  ],
+  [
+   "F3_LNGE",
+   "F3_c24",
+   11.8,
+   "door"
+  ],
+  [
+   "F3_twc",
+   "F3_c34",
+   12.1,
+   "door"
+  ],
+  [
+   "F3_tec",
+   "F3_c35",
+   12.7,
+   "door"
+  ],
+  [
+   "F3_stairW",
+   "F3_c34",
+   9.4,
+   "door"
+  ],
+  [
+   "F3_stairE",
+   "F3_c35",
+   8.9,
+   "door"
+  ],
+  [
+   "F3_stairC",
+   "F3_c7",
+   2.8,
+   "door"
+  ],
+  [
+   "F3_liftC",
+   "F3_c31",
+   3.4,
+   "door"
+  ],
+  [
+   "F3_exitW",
+   "F3_c34",
+   9.0,
+   "door"
+  ],
+  [
+   "F3_exitE",
+   "F3_c35",
+   7.8,
+   "door"
+  ],
+  [
+   "F4_c0",
+   "F4_c1",
+   3.3,
+   "walk"
+  ],
+  [
+   "F4_c1",
+   "F4_c2",
+   7.8,
+   "walk"
+  ],
+  [
+   "F4_c2",
+   "F4_c3",
+   2.5,
+   "walk"
+  ],
+  [
+   "F4_c3",
+   "F4_c4",
+   5.1,
+   "walk"
+  ],
+  [
+   "F4_c4",
+   "F4_c5",
+   0.1,
+   "walk"
+  ],
+  [
+   "F4_c5",
+   "F4_c6",
+   7.7,
+   "walk"
+  ],
+  [
+   "F4_c6",
+   "F4_c7",
+   0.2,
+   "walk"
+  ],
+  [
+   "F4_c7",
+   "F4_c8",
+   4.4,
+   "walk"
+  ],
+  [
+   "F4_c8",
+   "F4_c9",
+   6.9,
+   "walk"
+  ],
+  [
+   "F4_c9",
+   "F4_c10",
+   2.2,
+   "walk"
+  ],
+  [
+   "F4_c10",
+   "F4_c11",
+   4.5,
+   "walk"
+  ],
+  [
+   "F4_c11",
+   "F4_c12",
+   4.7,
+   "walk"
+  ],
+  [
+   "F4_c12",
+   "F4_c13",
+   0.3,
+   "walk"
+  ],
+  [
+   "F4_c13",
+   "F4_c14",
+   7.6,
+   "walk"
+  ],
+  [
+   "F4_c14",
+   "F4_c15",
+   5.0,
+   "walk"
+  ],
+  [
+   "F4_c15",
+   "F4_c16",
+   2.8,
+   "walk"
+  ],
+  [
+   "F4_c16",
+   "F4_c17",
+   7.7,
+   "walk"
+  ],
+  [
+   "F4_c17",
+   "F4_c18",
+   3.1,
+   "walk"
+  ],
+  [
+   "F4_c19",
+   "F4_c20",
+   3.4,
+   "walk"
+  ],
+  [
+   "F4_c20",
+   "F4_c21",
+   7.8,
+   "walk"
+  ],
+  [
+   "F4_c21",
+   "F4_c22",
+   2.4,
+   "walk"
+  ],
+  [
+   "F4_c22",
+   "F4_c23",
+   1.4,
+   "walk"
+  ],
+  [
+   "F4_c24",
+   "F4_c25",
+   0.4,
+   "walk"
+  ],
+  [
+   "F4_c25",
+   "F4_c26",
+   2.8,
+   "walk"
+  ],
+  [
+   "F4_c26",
+   "F4_c27",
+   7.8,
+   "walk"
+  ],
+  [
+   "F4_c27",
+   "F4_c28",
+   3.0,
+   "walk"
+  ],
+  [
+   "F4_c28",
+   "F4_c29",
+   1.3,
+   "walk"
+  ],
+  [
+   "F4_c30",
+   "F4_c31",
+   0.9,
+   "walk"
+  ],
+  [
+   "F4_c31",
+   "F4_c32",
+   2.8,
+   "walk"
+  ],
+  [
+   "F4_c32",
+   "F4_c33",
+   7.8,
+   "walk"
+  ],
+  [
+   "F4_c33",
+   "F4_c34",
+   3.0,
+   "walk"
+  ],
+  [
+   "F4_c0",
+   "F4_c35",
+   6.0,
+   "walk"
+  ],
+  [
+   "F4_c35",
+   "F4_c36",
+   4.8,
+   "walk"
+  ],
+  [
+   "F4_c36",
+   "F4_c19",
+   1.2,
+   "walk"
+  ],
+  [
+   "F4_c3",
+   "F4_c22",
+   11.9,
+   "walk"
+  ],
+  [
+   "F4_c8",
+   "F4_c25",
+   11.9,
+   "walk"
+  ],
+  [
+   "F4_c11",
+   "F4_c37",
+   4.4,
+   "walk"
+  ],
+  [
+   "F4_c37",
+   "F4_c28",
+   7.6,
+   "walk"
+  ],
+  [
+   "F4_c15",
+   "F4_c31",
+   11.9,
+   "walk"
+  ],
+  [
+   "F4_c18",
+   "F4_c38",
+   6.0,
+   "walk"
+  ],
+  [
+   "F4_c38",
+   "F4_c39",
+   4.8,
+   "walk"
+  ],
+  [
+   "F4_c39",
+   "F4_c34",
+   1.2,
+   "walk"
+  ],
+  [
+   "F4_c40",
+   "F4_c35",
+   4.0,
+   "walk"
+  ],
+  [
+   "F4_c41",
+   "F4_c38",
+   4.5,
+   "walk"
+  ],
+  [
+   "F4_407",
+   "F4_c1",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_406",
+   "F4_c2",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_404",
+   "F4_c4",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_402",
+   "F4_c7",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_401",
+   "F4_c10",
+   9.3,
+   "door"
+  ],
+  [
+   "F4_401B",
+   "F4_c12",
+   7.3,
+   "door"
+  ],
+  [
+   "F4_416",
+   "F4_c14",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_418",
+   "F4_c16",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_419",
+   "F4_c17",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_408",
+   "F4_c0",
+   6.8,
+   "door"
+  ],
+  [
+   "F4_420",
+   "F4_c18",
+   7.2,
+   "door"
+  ],
+  [
+   "F4_405",
+   "F4_c5",
+   4.2,
+   "door"
+  ],
+  [
+   "F4_403",
+   "F4_c6",
+   4.4,
+   "door"
+  ],
+  [
+   "F4_415",
+   "F4_c13",
+   4.2,
+   "door"
+  ],
+  [
+   "F4_417",
+   "F4_c14",
+   4.2,
+   "door"
+  ],
+  [
+   "F4_411",
+   "F4_c36",
+   5.1,
+   "door"
+  ],
+  [
+   "F4_412",
+   "F4_c20",
+   4.3,
+   "door"
+  ],
+  [
+   "F4_413",
+   "F4_c21",
+   4.4,
+   "door"
+  ],
+  [
+   "F4_414A",
+   "F4_c26",
+   4.8,
+   "door"
+  ],
+  [
+   "F4_414",
+   "F4_c27",
+   4.8,
+   "door"
+  ],
+  [
+   "F4_425",
+   "F4_c32",
+   4.4,
+   "door"
+  ],
+  [
+   "F4_424",
+   "F4_c33",
+   4.4,
+   "door"
+  ],
+  [
+   "F4_423",
+   "F4_c39",
+   5.7,
+   "door"
+  ],
+  [
+   "F4_twc",
+   "F4_c40",
+   12.5,
+   "door"
+  ],
+  [
+   "F4_tec",
+   "F4_c41",
+   11.6,
+   "door"
+  ],
+  [
+   "F4_stairW",
+   "F4_c40",
+   9.3,
+   "door"
+  ],
+  [
+   "F4_stairE",
+   "F4_c41",
+   9.1,
+   "door"
+  ],
+  [
+   "F4_stairC",
+   "F4_c9",
+   3.0,
+   "door"
+  ],
+  [
+   "F4_liftC",
+   "F4_c37",
+   4.1,
+   "door"
+  ],
+  [
+   "F4_exitW",
+   "F4_c40",
+   9.3,
+   "door"
+  ],
+  [
+   "F4_exitE",
+   "F4_c41",
+   8.2,
+   "door"
+  ],
+  [
+   "F5_c0",
+   "F5_c1",
+   2.8,
+   "walk"
+  ],
+  [
+   "F5_c1",
+   "F5_c2",
+   8.2,
+   "walk"
+  ],
+  [
+   "F5_c2",
+   "F5_c3",
+   3.8,
+   "walk"
+  ],
+  [
+   "F5_c3",
+   "F5_c4",
+   4.4,
+   "walk"
+  ],
+  [
+   "F5_c4",
+   "F5_c5",
+   0.1,
+   "walk"
+  ],
+  [
+   "F5_c5",
+   "F5_c6",
+   8.2,
+   "walk"
+  ],
+  [
+   "F5_c6",
+   "F5_c7",
+   5.4,
+   "walk"
+  ],
+  [
+   "F5_c7",
+   "F5_c8",
+   2.0,
+   "walk"
+  ],
+  [
+   "F5_c8",
+   "F5_c9",
+   4.8,
+   "walk"
+  ],
+  [
+   "F5_c9",
+   "F5_c10",
+   7.2,
+   "walk"
+  ],
+  [
+   "F5_c10",
+   "F5_c11",
+   5.0,
+   "walk"
+  ],
+  [
+   "F5_c11",
+   "F5_c12",
+   0.1,
+   "walk"
+  ],
+  [
+   "F5_c12",
+   "F5_c13",
+   8.0,
+   "walk"
+  ],
+  [
+   "F5_c13",
+   "F5_c14",
+   0.1,
+   "walk"
+  ],
+  [
+   "F5_c14",
+   "F5_c15",
+   5.1,
+   "walk"
+  ],
+  [
+   "F5_c15",
+   "F5_c16",
+   3.1,
+   "walk"
+  ],
+  [
+   "F5_c16",
+   "F5_c17",
+   8.1,
+   "walk"
+  ],
+  [
+   "F5_c17",
+   "F5_c18",
+   3.6,
+   "walk"
+  ],
+  [
+   "F5_c19",
+   "F5_c20",
+   2.8,
+   "walk"
+  ],
+  [
+   "F5_c20",
+   "F5_c21",
+   8.3,
+   "walk"
+  ],
+  [
+   "F5_c21",
+   "F5_c22",
+   3.7,
+   "walk"
+  ],
+  [
+   "F5_c22",
+   "F5_c23",
+   4.5,
+   "walk"
+  ],
+  [
+   "F5_c23",
+   "F5_c24",
+   8.2,
+   "walk"
+  ],
+  [
+   "F5_c24",
+   "F5_c25",
+   0.1,
+   "walk"
+  ],
+  [
+   "F5_c25",
+   "F5_c26",
+   5.3,
+   "walk"
+  ],
+  [
+   "F5_c26",
+   "F5_c27",
+   7.1,
+   "walk"
+  ],
+  [
+   "F5_c27",
+   "F5_c28",
+   6.9,
+   "walk"
+  ],
+  [
+   "F5_c28",
+   "F5_c29",
+   5.0,
+   "walk"
+  ],
+  [
+   "F5_c29",
+   "F5_c30",
+   8.1,
+   "walk"
+  ],
+  [
+   "F5_c30",
+   "F5_c31",
+   5.2,
+   "walk"
+  ],
+  [
+   "F5_c31",
+   "F5_c32",
+   3.1,
+   "walk"
+  ],
+  [
+   "F5_c32",
+   "F5_c33",
+   8.2,
+   "walk"
+  ],
+  [
+   "F5_c33",
+   "F5_c34",
+   3.5,
+   "walk"
+  ],
+  [
+   "F5_c0",
+   "F5_c35",
+   6.0,
+   "walk"
+  ],
+  [
+   "F5_c35",
+   "F5_c36",
+   5.2,
+   "walk"
+  ],
+  [
+   "F5_c36",
+   "F5_c19",
+   1.4,
+   "walk"
+  ],
+  [
+   "F5_c3",
+   "F5_c22",
+   12.6,
+   "walk"
+  ],
+  [
+   "F5_c7",
+   "F5_c26",
+   12.6,
+   "walk"
+  ],
+  [
+   "F5_c10",
+   "F5_c37",
+   4.4,
+   "walk"
+  ],
+  [
+   "F5_c37",
+   "F5_c28",
+   8.3,
+   "walk"
+  ],
+  [
+   "F5_c15",
+   "F5_c31",
+   12.6,
+   "walk"
+  ],
+  [
+   "F5_c18",
+   "F5_c38",
+   0.5,
+   "walk"
+  ],
+  [
+   "F5_c38",
+   "F5_c39",
+   5.9,
+   "walk"
+  ],
+  [
+   "F5_c39",
+   "F5_c40",
+   6.0,
+   "walk"
+  ],
+  [
+   "F5_c40",
+   "F5_c34",
+   0.2,
+   "walk"
+  ],
+  [
+   "F5_c41",
+   "F5_c35",
+   6.4,
+   "walk"
+  ],
+  [
+   "F5_c42",
+   "F5_c39",
+   4.7,
+   "walk"
+  ],
+  [
+   "F5_506",
+   "F5_c1",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_505",
+   "F5_c2",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_503",
+   "F5_c4",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_501",
+   "F5_c8",
+   9.5,
+   "door"
+  ],
+  [
+   "F5_517",
+   "F5_c11",
+   9.7,
+   "door"
+  ],
+  [
+   "F5_519",
+   "F5_c13",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_521",
+   "F5_c16",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_522",
+   "F5_c17",
+   9.6,
+   "door"
+  ],
+  [
+   "F5_507",
+   "F5_c0",
+   7.8,
+   "door"
+  ],
+  [
+   "F5_523",
+   "F5_c18",
+   6.2,
+   "door"
+  ],
+  [
+   "F5_HODE",
+   "F5_c38",
+   6.4,
+   "door"
+  ],
+  [
+   "F5_504",
+   "F5_c5",
+   4.3,
+   "door"
+  ],
+  [
+   "F5_502",
+   "F5_c6",
+   3.6,
+   "door"
+  ],
+  [
+   "F5_515",
+   "F5_c24",
+   5.8,
+   "door"
+  ],
+  [
+   "F5_518",
+   "F5_c12",
+   4.2,
+   "door"
+  ],
+  [
+   "F5_520",
+   "F5_c14",
+   4.3,
+   "door"
+  ],
+  [
+   "F5_510",
+   "F5_c36",
+   6.1,
+   "door"
+  ],
+  [
+   "F5_511",
+   "F5_c20",
+   4.4,
+   "door"
+  ],
+  [
+   "F5_512",
+   "F5_c21",
+   4.5,
+   "door"
+  ],
+  [
+   "F5_513",
+   "F5_c23",
+   4.5,
+   "door"
+  ],
+  [
+   "F5_514",
+   "F5_c25",
+   4.5,
+   "door"
+  ],
+  [
+   "F5_516",
+   "F5_c27",
+   5.2,
+   "door"
+  ],
+  [
+   "F5_529",
+   "F5_c29",
+   4.7,
+   "door"
+  ],
+  [
+   "F5_528",
+   "F5_c30",
+   4.5,
+   "door"
+  ],
+  [
+   "F5_527",
+   "F5_c32",
+   4.5,
+   "door"
+  ],
+  [
+   "F5_526A",
+   "F5_c33",
+   4.4,
+   "door"
+  ],
+  [
+   "F5_526",
+   "F5_c40",
+   6.0,
+   "door"
+  ],
+  [
+   "F5_twc",
+   "F5_c41",
+   11.9,
+   "door"
+  ],
+  [
+   "F5_tec",
+   "F5_c42",
+   12.8,
+   "door"
+  ],
+  [
+   "F5_stairW",
+   "F5_c41",
+   8.4,
+   "door"
+  ],
+  [
+   "F5_stairE",
+   "F5_c42",
+   9.4,
+   "door"
+  ],
+  [
+   "F5_stairC",
+   "F5_c9",
+   2.7,
+   "door"
+  ],
+  [
+   "F5_liftC",
+   "F5_c37",
+   4.4,
+   "door"
+  ],
+  [
+   "F5_exitW",
+   "F5_c41",
+   8.2,
+   "door"
+  ],
+  [
+   "F5_exitE",
+   "F5_c42",
+   8.6,
+   "door"
+  ],
+  [
+   "F0_stairW",
+   "F1_stairW",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F0_stairE",
+   "F1_stairE",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F0_stairC",
+   "F1_stairC",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F0_liftC",
+   "F1_liftC",
+   10.0,
+   "lift"
+  ],
+  [
+   "F1_stairW",
+   "F2_stairW",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F1_stairE",
+   "F2_stairE",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F1_stairC",
+   "F2_stairC",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F1_liftC",
+   "F2_liftC",
+   10.0,
+   "lift"
+  ],
+  [
+   "F2_stairW",
+   "F3_stairW",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F2_stairE",
+   "F3_stairE",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F2_stairC",
+   "F3_stairC",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F2_liftC",
+   "F3_liftC",
+   10.0,
+   "lift"
+  ],
+  [
+   "F3_stairW",
+   "F4_stairW",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F3_stairE",
+   "F4_stairE",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F3_stairC",
+   "F4_stairC",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F3_liftC",
+   "F4_liftC",
+   10.0,
+   "lift"
+  ],
+  [
+   "F4_stairW",
+   "F5_stairW",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F4_stairE",
+   "F5_stairE",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F4_stairC",
+   "F5_stairC",
+   8.0,
+   "stairs"
+  ],
+  [
+   "F4_liftC",
+   "F5_liftC",
+   10.0,
+   "lift"
+  ]
+ ]
+}

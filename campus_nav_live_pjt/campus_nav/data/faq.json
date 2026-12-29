@@ -1,0 +1,612 @@
+[
+ {
+  "id": "greet",
+  "q": {
+   "en": [
+    "hi",
+    "hello",
+    "hey",
+    "good morning",
+    "good afternoon"
+   ],
+   "hi": [
+    "नमस्ते",
+    "हैलो",
+    "हाय",
+    "सुप्रभात"
+   ],
+   "mr": [
+    "नमस्कार",
+    "हॅलो",
+    "हाय",
+    "शुभ प्रभात"
+   ]
+  },
+  "a": {
+   "en": "Hello! I can show you the way to any room, tell you where the library, canteen or toilets are, and answer campus questions. Try: \"Where is the library?\"",
+   "hi": "नमस्ते! मैं किसी भी कमरे का रास्ता दिखा सकता हूँ और कैंपस के सवालों के जवाब दे सकता हूँ। पूछें: \"लाइब्रेरी कहाँ है?\"",
+   "mr": "नमस्कार! मी कोणत्याही खोलीचा रस्ता दाखवू शकतो आणि कॅम्पसबद्दलच्या प्रश्नांची उत्तरे देऊ शकतो. विचारा: \"लायब्ररी कुठे आहे?\""
+  }
+ },
+ {
+  "id": "thanks",
+  "q": {
+   "en": [
+    "thanks",
+    "thank you",
+    "thanks a lot"
+   ],
+   "hi": [
+    "धन्यवाद",
+    "शुक्रिया",
+    "थैंक यू"
+   ],
+   "mr": [
+    "धन्यवाद",
+    "आभारी आहे",
+    "थँक यू"
+   ]
+  },
+  "a": {
+   "en": "You're welcome!",
+   "hi": "आपका स्वागत है!",
+   "mr": "आपले स्वागत आहे!"
+  }
+ },
+ {
+  "id": "help",
+  "q": {
+   "en": [
+    "help",
+    "what can you do",
+    "how to use this",
+    "how does this work"
+   ],
+   "hi": [
+    "मदद",
+    "आप क्या कर सकते हैं",
+    "इसका उपयोग कैसे करें"
+   ],
+   "mr": [
+    "मदत",
+    "तू काय करू शकतोस",
+    "हे कसे वापरायचे"
+   ]
+  },
+  "a": {
+   "en": "Choose a destination and tap Navigate, or just ask me - by typing or with the mic - in English, Hindi or Marathi. You can say a room name or number, or things like \"nearest toilet\".",
+   "hi": "गंतव्य चुनकर Navigate दबाएँ, या मुझसे पूछें - टाइप करके या माइक से - हिंदी, मराठी या अंग्रेज़ी में। कमरे का नाम या नंबर, या \"सबसे पास का टॉयलेट\" बोल सकते हैं।",
+   "mr": "ठिकाण निवडा आणि Navigate दाबा, किंवा मला विचारा - टाईप करून किंवा माईकने - मराठी, हिंदी किंवा इंग्रजीत. खोलीचे नाव किंवा नंबर, किंवा \"जवळचे टॉयलेट\" सांगू शकता."
+  }
+ },
+ {
+  "id": "library",
+  "goto": "F2_LIB",
+  "q": {
+   "en": [
+    "where is the library",
+    "library location",
+    "how to go to library",
+    "i want to go to the library",
+    "library",
+    "i need to return a book",
+    "where can i borrow books",
+    "issue books"
+   ],
+   "hi": [
+    "लाइब्रेरी कहाँ है",
+    "पुस्तकालय कहाँ है",
+    "लाइब्रेरी का रास्ता",
+    "मुझे लाइब्रेरी जाना है",
+    "किताब वापस करनी है",
+    "किताबें कहाँ मिलेंगी"
+   ],
+   "mr": [
+    "लायब्ररी कुठे आहे",
+    "ग्रंथालय कुठे आहे",
+    "लायब्ररीचा रस्ता",
+    "मला लायब्ररीला जायचे आहे",
+    "पुस्तक परत करायचे आहे",
+    "पुस्तके कुठे मिळतील"
+   ]
+  },
+  "a": {
+   "en": "The library is on the 2nd floor.",
+   "hi": "लाइब्रेरी दूसरी मंज़िल पर है।",
+   "mr": "ग्रंथालय दुसऱ्या मजल्यावर आहे."
+  }
+ },
+ {
+  "id": "canteen",
+  "goto": "F0_009",
+  "q": {
+   "en": [
+    "where is the canteen",
+    "canteen location",
+    "where can i eat",
+    "where is the cafeteria",
+    "food court",
+    "canteen",
+    "lunch",
+    "where can i have lunch",
+    "i am hungry",
+    "breakfast",
+    "snacks"
+   ],
+   "hi": [
+    "कैंटीन कहाँ है",
+    "खाना कहाँ मिलेगा",
+    "कैंटीन का रास्ता",
+    "मुझे कैंटीन जाना है",
+    "भूख लगी है",
+    "लंच कहाँ मिलेगा",
+    "नाश्ता कहाँ मिलेगा"
+   ],
+   "mr": [
+    "कॅन्टीन कुठे आहे",
+    "कँटीन कुठे आहे",
+    "जेवण कुठे मिळेल",
+    "मला कॅन्टीनला जायचे आहे",
+    "भूक लागली आहे",
+    "जेवण कुठे मिळेल",
+    "नाश्ता कुठे मिळेल"
+   ]
+  },
+  "a": {
+   "en": "The canteen is on the ground floor, in the west wing.",
+   "hi": "कैंटीन भूतल पर, पश्चिम विंग में है।",
+   "mr": "कॅन्टीन तळमजल्यावर, पश्चिम विंगमध्ये आहे."
+  }
+ },
+ {
+  "id": "principal",
+  "goto": "F0_025P",
+  "q": {
+   "en": [
+    "where is the principal",
+    "principal office",
+    "principal room",
+    "where can i meet the principal"
+   ],
+   "hi": [
+    "प्रिंसिपल का ऑफिस कहाँ है",
+    "प्राचार्य कार्यालय कहाँ है",
+    "प्रिंसिपल रूम कहाँ है",
+    "प्रिंसिपल से मिलना है"
+   ],
+   "mr": [
+    "प्रिंसिपल ऑफिस कुठे आहे",
+    "प्राचार्य कार्यालय कुठे आहे",
+    "प्रिंसिपल रूम कुठे आहे",
+    "प्रिंसिपलना भेटायचे आहे"
+   ]
+  },
+  "a": {
+   "en": "The Principal's room is on the ground floor, near the reception.",
+   "hi": "प्रिंसिपल का कमरा भूतल पर, रिसेप्शन के पास है।",
+   "mr": "प्रिंसिपलची खोली तळमजल्यावर, रिसेप्शनजवळ आहे."
+  }
+ },
+ {
+  "id": "admin",
+  "goto": "F0_010",
+  "q": {
+   "en": [
+    "admin office",
+    "where is the admin department",
+    "administration office",
+    "office"
+   ],
+   "hi": [
+    "एडमिन ऑफिस कहाँ है",
+    "प्रशासन कार्यालय कहाँ है",
+    "ऑफिस कहाँ है"
+   ],
+   "mr": [
+    "ॲडमिन ऑफिस कुठे आहे",
+    "प्रशासन कार्यालय कुठे आहे",
+    "ऑफिस कुठे आहे"
+   ]
+  },
+  "a": {
+   "en": "The Admin Department is on the ground floor, west of the entrance lobby.",
+   "hi": "एडमिन डिपार्टमेंट भूतल पर, एंट्रेंस लॉबी के पश्चिम में है।",
+   "mr": "ॲडमिन डिपार्टमेंट तळमजल्यावर, एंट्रन्स लॉबीच्या पश्चिमेला आहे."
+  }
+ },
+ {
+  "id": "cash",
+  "goto": "F0_010A",
+  "q": {
+   "en": [
+    "where do i pay fees",
+    "fee payment counter",
+    "cash counter",
+    "where to pay the fees",
+    "accounts section"
+   ],
+   "hi": [
+    "फीस कहाँ जमा करें",
+    "कैश काउंटर कहाँ है",
+    "फीस काउंटर कहाँ है",
+    "फीस कहाँ भरनी है"
+   ],
+   "mr": [
+    "फी कुठे भरायची",
+    "कॅश काउंटर कुठे आहे",
+    "फी काउंटर कुठे आहे",
+    "फी कुठे जमा करायची"
+   ]
+  },
+  "a": {
+   "en": "The Cash Counter is on the ground floor, next to the Admin Department.",
+   "hi": "कैश काउंटर भूतल पर, एडमिन डिपार्टमेंट के पास है।",
+   "mr": "कॅश काउंटर तळमजल्यावर, ॲडमिन डिपार्टमेंटजवळ आहे."
+  }
+ },
+ {
+  "id": "reception",
+  "goto": "F0_012",
+  "q": {
+   "en": [
+    "where is the reception",
+    "reception desk",
+    "help desk",
+    "enquiry"
+   ],
+   "hi": [
+    "रिसेप्शन कहाँ है",
+    "पूछताछ कहाँ है",
+    "हेल्प डेस्क कहाँ है"
+   ],
+   "mr": [
+    "रिसेप्शन कुठे आहे",
+    "चौकशी कुठे आहे",
+    "हेल्प डेस्क कुठे आहे"
+   ]
+  },
+  "a": {
+   "en": "The reception is on the ground floor, just inside the main entrance.",
+   "hi": "रिसेप्शन भूतल पर, मुख्य प्रवेश द्वार के अंदर है।",
+   "mr": "रिसेप्शन तळमजल्यावर, मुख्य प्रवेशद्वाराच्या आत आहे."
+  }
+ },
+ {
+  "id": "auditorium",
+  "goto": "F0_006",
+  "q": {
+   "en": [
+    "where is the auditorium",
+    "auditorium",
+    "where are events held"
+   ],
+   "hi": [
+    "ऑडिटोरियम कहाँ है",
+    "सभागृह कहाँ है"
+   ],
+   "mr": [
+    "ऑडिटोरियम कुठे आहे",
+    "सभागृह कुठे आहे"
+   ]
+  },
+  "a": {
+   "en": "The auditorium is on the ground floor, in the west wing.",
+   "hi": "ऑडिटोरियम भूतल पर, पश्चिम विंग में है।",
+   "mr": "ऑडिटोरियम तळमजल्यावर, पश्चिम विंगमध्ये आहे."
+  }
+ },
+ {
+  "id": "toilet",
+  "goto": "nearest:toilet",
+  "q": {
+   "en": [
+    "where is the toilet",
+    "nearest toilet",
+    "washroom",
+    "restroom",
+    "bathroom",
+    "where is the washroom",
+    "toilet"
+   ],
+   "hi": [
+    "टॉयलेट कहाँ है",
+    "सबसे पास का टॉयलेट",
+    "वॉशरूम कहाँ है",
+    "शौचालय कहाँ है",
+    "बाथरूम कहाँ है",
+    "मुझे टॉयलेट जाना है",
+    "मुझे वॉशरूम जाना है"
+   ],
+   "mr": [
+    "टॉयलेट कुठे आहे",
+    "जवळचे टॉयलेट",
+    "वॉशरूम कुठे आहे",
+    "स्वच्छतागृह कुठे आहे",
+    "शौचालय कुठे आहे",
+    "मला टॉयलेटला जायचे आहे",
+    "टॉयलेटला जायचे आहे"
+   ]
+  },
+  "a": {
+   "en": "Taking you to the nearest toilet.",
+   "hi": "आपको सबसे पास के टॉयलेट तक ले चलता हूँ।",
+   "mr": "तुम्हाला जवळच्या टॉयलेटकडे घेऊन जातो."
+  }
+ },
+ {
+  "id": "lift",
+  "goto": "nearest:lift",
+  "q": {
+   "en": [
+    "where is the lift",
+    "nearest lift",
+    "elevator",
+    "where is the elevator",
+    "lift"
+   ],
+   "hi": [
+    "लिफ्ट कहाँ है",
+    "सबसे पास की लिफ्ट",
+    "एलिवेटर कहाँ है"
+   ],
+   "mr": [
+    "लिफ्ट कुठे आहे",
+    "जवळची लिफ्ट",
+    "एलिव्हेटर कुठे आहे"
+   ]
+  },
+  "a": {
+   "en": "Taking you to the nearest lift.",
+   "hi": "आपको सबसे पास की लिफ्ट तक ले चलता हूँ।",
+   "mr": "तुम्हाला जवळच्या लिफ्टकडे घेऊन जातो."
+  }
+ },
+ {
+  "id": "stairs",
+  "goto": "nearest:stairs",
+  "q": {
+   "en": [
+    "where are the stairs",
+    "nearest stairs",
+    "staircase",
+    "stairs"
+   ],
+   "hi": [
+    "सीढ़ियाँ कहाँ हैं",
+    "सबसे पास की सीढ़ी",
+    "जीना कहाँ है"
+   ],
+   "mr": [
+    "जिना कुठे आहे",
+    "जवळचा जिना",
+    "पायऱ्या कुठे आहेत"
+   ]
+  },
+  "a": {
+   "en": "Taking you to the nearest stairs.",
+   "hi": "आपको सबसे पास की सीढ़ियों तक ले चलता हूँ।",
+   "mr": "तुम्हाला जवळच्या जिन्याकडे घेऊन जातो."
+  }
+ },
+ {
+  "id": "exit",
+  "goto": "nearest:exit",
+  "q": {
+   "en": [
+    "emergency exit",
+    "where is the nearest exit",
+    "how do i get out",
+    "fire exit",
+    "fire emergency",
+    "exit"
+   ],
+   "hi": [
+    "इमरजेंसी एग्ज़िट कहाँ है",
+    "निकास कहाँ है",
+    "आग लगी है बाहर कैसे जाएँ",
+    "बाहर निकलने का रास्ता"
+   ],
+   "mr": [
+    "इमर्जन्सी एक्झिट कुठे आहे",
+    "बाहेर जायचा रस्ता",
+    "आग लागली आहे बाहेर कसे जायचे",
+    "निकास कुठे आहे"
+   ]
+  },
+  "a": {
+   "en": "Showing the nearest emergency exit. In an emergency call Fire 101, Police 100, Ambulance 102 (Sahyadri Hospital: 088888-22222).",
+   "hi": "सबसे पास का इमरजेंसी एग्ज़िट दिखा रहा हूँ। आपात स्थिति में फायर 101, पुलिस 100, एम्बुलेंस 102 (सह्याद्री हॉस्पिटल: 088888-22222)।",
+   "mr": "जवळचा इमर्जन्सी एक्झिट दाखवत आहे. आणीबाणीत फायर 101, पोलीस 100, रुग्णवाहिका 102 (सह्याद्री हॉस्पिटल: 088888-22222)."
+  }
+ },
+ {
+  "id": "emergency",
+  "q": {
+   "en": [
+    "emergency number",
+    "ambulance number",
+    "police number",
+    "fire brigade number",
+    "hospital number"
+   ],
+   "hi": [
+    "इमरजेंसी नंबर",
+    "एम्बुलेंस नंबर",
+    "पुलिस का नंबर",
+    "अस्पताल का नंबर"
+   ],
+   "mr": [
+    "इमर्जन्सी नंबर",
+    "रुग्णवाहिका नंबर",
+    "पोलिसांचा नंबर",
+    "हॉस्पिटलचा नंबर"
+   ]
+  },
+  "a": {
+   "en": "Fire brigade 101, Police 100, Ambulance 102, Sahyadri Hospital 088888-22222.",
+   "hi": "फायर ब्रिगेड 101, पुलिस 100, एम्बुलेंस 102, सह्याद्री हॉस्पिटल 088888-22222।",
+   "mr": "फायर ब्रिगेड 101, पोलीस 100, रुग्णवाहिका 102, सह्याद्री हॉस्पिटल 088888-22222."
+  }
+ },
+ {
+  "id": "firstaid",
+  "goto": "F1_115",
+  "q": {
+   "en": [
+    "first aid",
+    "medical room",
+    "where is the first aid room",
+    "i am sick",
+    "doctor",
+    "i need medical help"
+   ],
+   "hi": [
+    "फर्स्ट एड कहाँ है",
+    "मेडिकल रूम कहाँ है",
+    "मेरी तबीयत खराब है",
+    "डॉक्टर कहाँ है"
+   ],
+   "mr": [
+    "फर्स्ट एड कुठे आहे",
+    "मेडिकल रूम कुठे आहे",
+    "माझी तब्येत बरी नाही",
+    "डॉक्टर कुठे आहेत"
+   ]
+  },
+  "a": {
+   "en": "The First Aid & Medical Room is on the 1st floor.",
+   "hi": "फर्स्ट एड और मेडिकल रूम पहली मंज़िल पर है।",
+   "mr": "फर्स्ट एड आणि मेडिकल रूम पहिल्या मजल्यावर आहे."
+  }
+ },
+ {
+  "id": "exam",
+  "goto": "F1_129",
+  "q": {
+   "en": [
+    "exam cell",
+    "where is the exam control room",
+    "exam section",
+    "where do i get hall tickets",
+    "examination office"
+   ],
+   "hi": [
+    "एग्जाम सेल कहाँ है",
+    "परीक्षा कक्ष कहाँ है",
+    "हॉल टिकट कहाँ मिलेगा"
+   ],
+   "mr": [
+    "एक्झाम सेल कुठे आहे",
+    "परीक्षा कक्ष कुठे आहे",
+    "हॉल तिकीट कुठे मिळेल"
+   ]
+  },
+  "a": {
+   "en": "The Exam Control Room is on the 1st floor.",
+   "hi": "एग्जाम कंट्रोल रूम पहली मंज़िल पर है।",
+   "mr": "एक्झाम कंट्रोल रूम पहिल्या मजल्यावर आहे."
+  }
+ },
+ {
+  "id": "seminar",
+  "goto": "nearest:seminar",
+  "q": {
+   "en": [
+    "seminar hall",
+    "where is the seminar hall",
+    "nearest seminar hall"
+   ],
+   "hi": [
+    "सेमिनार हॉल कहाँ है",
+    "सबसे पास का सेमिनार हॉल"
+   ],
+   "mr": [
+    "सेमिनार हॉल कुठे आहे",
+    "जवळचा सेमिनार हॉल"
+   ]
+  },
+  "a": {
+   "en": "There are seminar halls on the 1st, 3rd and 5th floors. Taking you to the nearest one.",
+   "hi": "सेमिनार हॉल पहली, तीसरी और पाँचवीं मंज़िल पर हैं। सबसे पास वाले तक ले चलता हूँ।",
+   "mr": "सेमिनार हॉल पहिल्या, तिसऱ्या आणि पाचव्या मजल्यावर आहेत. जवळच्या हॉलकडे घेऊन जातो."
+  }
+ },
+ {
+  "id": "timings",
+  "q": {
+   "en": [
+    "college timings",
+    "what time does college open",
+    "college hours",
+    "what time does college close",
+    "office hours"
+   ],
+   "hi": [
+    "कॉलेज का समय क्या है",
+    "कॉलेज कब खुलता है",
+    "कॉलेज कब बंद होता है",
+    "ऑफिस का समय"
+   ],
+   "mr": [
+    "कॉलेजची वेळ काय आहे",
+    "कॉलेज कधी सुरू होते",
+    "कॉलेज कधी बंद होते",
+    "ऑफिसची वेळ"
+   ]
+  },
+  "a": {
+   "en": "College timings: {timings}.",
+   "hi": "कॉलेज का समय: {timings}।",
+   "mr": "कॉलेजची वेळ: {timings}."
+  }
+ },
+ {
+  "id": "contact",
+  "q": {
+   "en": [
+    "college phone number",
+    "contact number",
+    "how to contact the college",
+    "email id of college"
+   ],
+   "hi": [
+    "कॉलेज का फोन नंबर",
+    "संपर्क नंबर",
+    "कॉलेज से संपर्क कैसे करें"
+   ],
+   "mr": [
+    "कॉलेजचा फोन नंबर",
+    "संपर्क क्रमांक",
+    "कॉलेजशी संपर्क कसा करायचा"
+   ]
+  },
+  "a": {
+   "en": "Contact: {contact}.",
+   "hi": "संपर्क: {contact}।",
+   "mr": "संपर्क: {contact}."
+  }
+ },
+ {
+  "id": "fees",
+  "q": {
+   "en": [
+    "what are the fees",
+    "fee structure",
+    "how much is the fee"
+   ],
+   "hi": [
+    "फीस कितनी है",
+    "फीस स्ट्रक्चर क्या है"
+   ],
+   "mr": [
+    "फी किती आहे",
+    "फी स्ट्रक्चर काय आहे"
+   ]
+  },
+  "a": {
+   "en": "Fee details: {fees}. Payments are made at the Cash Counter (ground floor).",
+   "hi": "फीस की जानकारी: {fees}। भुगतान कैश काउंटर (भूतल) पर होता है।",
+   "mr": "फीची माहिती: {fees}. भरणा कॅश काउंटर (तळमजला) येथे होतो."
+  }
+ }
+]

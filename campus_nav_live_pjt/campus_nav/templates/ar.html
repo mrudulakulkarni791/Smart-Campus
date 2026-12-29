@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Campus AR</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #05070f;
+      color: #fff;
+      font-family: Inter, system-ui, "Noto Sans Devanagari", sans-serif
+    }
+
+    video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    #stage {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 650px;
+      pointer-events: none;
+      padding-top: 8vh
+    }
+
+    #arrow {
+      width: 50vmin;
+      height: 50vmin;
+      transition: transform .12s linear;
+      filter: drop-shadow(0 10px 12px #000a)
+    }
+
+    #icon {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 34vmin;
+      filter: drop-shadow(0 10px 14px #000a);
+      pointer-events: none
+    }
+
+    #hud {
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      top: calc(8px + env(safe-area-inset-top));
+      background: #0b1022cc;
+      backdrop-filter: blur(10px);
+      border: 1px solid #ffffff22;
+      border-radius: 18px;
+      padding: 12px 14px
+    }
+
+    #txt {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3
+    }
+
+    #sub {
+      font-size: 12px;
+      opacity: .8;
+      margin-top: 4px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    #prog {
+      height: 4px;
+      background: #ffffff22;
+      border-radius: 4px;
+      margin-top: 8px;
+      overflow: hidden
+    }
+
+    #prog i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #22d3ee, #6366f1);
+      transition: width .3s
+    }
+
+    #bar {
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      bottom: calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.4fr 1fr 1fr;
+      gap: 6px
+    }
+
+    button {
+      font: inherit;
+      font-size: 13px;
+      padding: 13px 4px;
+      border-radius: 14px;
+      border: 1px solid #ffffff2a;
+      background: #0b1022cc;
+      color: #fff;
+      backdrop-filter: blur(8px)
+    }
+
+    button.p {
+      background: linear-gradient(135deg, #4338ca, #6366f1);
+      border: 0;
+      font-weight: 700;
+      font-size: 15px
+    }
+
+    button.on {
+      background: #0891b2
+    }
+
+    #start {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 50% 30%, #312e81, #05070f 70%);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 26px
+    }
+
+    #start h2 {
+      margin: 0;
+      font-size: 24px
+    }
+
+    #start p {
+      opacity: .85;
+      max-width: 420px;
+      margin: 0;
+      font-size: 14px
+    }
+
+    #start ul {
+      text-align: left;
+      font-size: 13px;
+      opacity: .85;
+      max-width: 420px;
+      padding-left: 18px;
+      margin: 0
+    }
+
+    #start button {
+      width: min(320px, 80%);
+      padding: 15px;
+      font-size: 16px
+    }
+
+    a {
+      color: #a5b4fc
+    }
+
+    #err {
+      color: #fca5a5;
+      font-size: 13px;
+      max-width: 420px
+    }
+
+    #livePosition {
+      font-size: 13px;
+      margin-top: 8px;
+      padding: 9px 11px;
+      background: #312e81cc;
+      border-radius: 9px;
+      color: #c7d2fe;
+    }
+  </style>
+</head>
+
+<body>
+  <video id="cam" playsinline muted autoplay></video>
+  <div id="stage"><svg id="arrow" viewBox="0 0 100 100" style="transform:rotateX(58deg)">
+      <path d="M50 4 L92 58 H66 V96 H34 V58 H8 Z" fill="#22d3ee" stroke="#fff" stroke-width="4"
+        stroke-linejoin="round" />
+    </svg></div>
+  <div id="icon"></div>
+  <div id="hud">
+    <div id="txt">…</div>
+    <div id="livePosition">
+      📍 Starting Point: Main Gate
+    </div>
+    <div id="sub"></div>
+    <div id="prog"><i id="pi"></i></div>
+  </div>
+  <div id="bar"><button onclick="prev()">◀</button><button id="bsay" onclick="toggleSay()">🔊</button><button class="p"
+      onclick="next()" id="bnext">▶</button><button id="bauto" onclick="toggleAuto()">👣</button><button
+      onclick="calib()" id="bcal">🧭</button></div>
+  <div id="start">
+    <h2 id="h1">AR navigation</h2>
+    <p id="h2"></p>
+    <ul id="tips"></ul>
+    <div id="err"></div><button class="p" onclick="begin()" id="bstart">Start</button><a href="/" id="back">← Back to
+      map</a>
+  </div>
+  <script>
+    const $ = id => document.getElementById(id), q = new URLSearchParams(location.search);
+    const lang = ["en", "hi", "mr"].includes(q.get("lang")) ? q.get("lang") : "en", start = q.get("start") || "F0_gate", to = q.get("to") || "", mode = q.get("mode") || "auto";
+    const VOICE = { en: "en-IN", hi: "hi-IN", mr: "mr-IN" };
+    const TX = {
+      en: { start: "Start AR", h1: "AR navigation", h2: "Point the camera ahead and follow the arrow. Hold the phone upright.", tips: ["Allow camera and motion access when asked.", "Tap 🧭 once while facing the first direction to calibrate the compass.", "👣 turns on step counting: steps advance automatically as you walk. Or tap ▶.", "Your starting point is Main Gate. Follow the camera guidance and estimated movement."], back: "← Back to map", step: "Step", left: "left", floor: "Take the stairs or lift", nocomp: "No compass on this device - follow the text and use the map.", cam: "Camera unavailable: ", cal: "Calibrated ✓", faceFirst: "Face the first direction, then tap 🧭", done: "Arrived 🎉" },
+      hi: { start: "AR शुरू करें", h1: "AR नेविगेशन", h2: "कैमरा सामने रखें और तीर का पालन करें। फ़ोन सीधा पकड़ें।", tips: ["पूछे जाने पर कैमरा और मोशन की अनुमति दें।", "पहली दिशा में मुँह करके एक बार 🧭 दबाएँ।", "👣 से कदम गिनती चालू होती है - कदमों के साथ स्टेप अपने-आप बदलते हैं। या ▶ दबाएँ।", "दीवार का QR स्कैन करके स्थान अपडेट करें।"], back: "← नक्शे पर वापस", step: "स्टेप", left: "बाकी", floor: "सीढ़ी या लिफ्ट लें", nocomp: "इस फ़ोन में कंपास नहीं है - टेक्स्ट और नक्शे का उपयोग करें।", cam: "कैमरा उपलब्ध नहीं: ", cal: "कैलिब्रेट हो गया ✓", faceFirst: "पहली दिशा में मुँह करें, फिर 🧭 दबाएँ", done: "पहुँच गए 🎉" },
+      mr: { start: "AR सुरू करा", h1: "AR नेव्हिगेशन", h2: "कॅमेरा समोर धरा आणि बाणाचे अनुसरण करा. फोन सरळ धरा.", tips: ["विचारल्यावर कॅमेरा आणि मोशनची परवानगी द्या.", "पहिल्या दिशेकडे तोंड करून एकदा 🧭 दाबा.", "👣 ने पावले मोजली जातात - चालताना स्टेप आपोआप बदलतात. किंवा ▶ दाबा.", "भिंतीवरील QR स्कॅन करून ठिकाण अपडेट करा."], back: "← नकाशाकडे परत", step: "स्टेप", left: "उरलेले", floor: "जिना किंवा लिफ्ट वापरा", nocomp: "या फोनमध्ये होकायंत्र नाही - मजकूर आणि नकाशा वापरा.", cam: "कॅमेरा उपलब्ध नाही: ", cal: "कॅलिब्रेट झाले ✓", faceFirst: "पहिल्या दिशेकडे तोंड करा, मग 🧭 दाबा", done: "पोहोचलात 🎉" }
+    }[lang];
+    $("h1").textContent = TX.h1; $("h2").textContent = TX.h2; $("bstart").textContent = TX.start; $("back").textContent = TX.back; $("back").href = "/?start=" + start + "&to=" + to;
+    $("tips").innerHTML = TX.tips.map(t => "<li>" + t + "</li>").join("");
+    let R = null, i = 0, heading = 0, north = 0, haveCompass = false, auto = false, say = true, walked = 0, stride = 0.7;
+    const get = (k, d) => { try { return parseFloat(localStorage.getItem(k)) || d } catch (e) { return d } }, put = (k, v) => { try { localStorage.setItem(k, v) } catch (e) { } };
+    north = get("north", 0); stride = get("stride", 0.7);
+    fetch(`/api/route?from=${start}&to=${to}&lang=${lang}&mode=${mode}&nolog=1`).then(r => r.json()).then(r => { if (r.error) { $("err").textContent = "Route not found"; return; } R = r; show(); });
+    const node = id => R.points.find(p => p.id === id), bearing = (a, b) => Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI;
+    function target() { const s = R.steps[i], n = R.steps[i + 1]; if (!n || !["walk", "left", "right"].includes(s.type)) return null; const a = node(s.node), b = node(n.node); return a && b ? bearing(a, b) : null; }
+    function show() {
+      if (!R) return; const s = R.steps[i]; walked = 0;
+      $("txt").textContent = s.text; $("livePosition").textContent =
+        "📍 Estimated Floor: " + s.floor +
+        " | Route Step: " + (i + 1) +
+        "/" + R.steps.length; $("pi").style.width = (100 * i / (R.steps.length - 1 || 1)) + "%";
+      const isMove = ["walk", "left", "right"].includes(s.type);
+      $("arrow").style.display = isMove ? "block" : "none"; $("icon").style.display = isMove ? "none" : "flex"; $("icon").textContent = ({ stairs: "🪜", lift: "🛗", arrive: "🏁" })[s.type] || "•";
+      upd(); sub(); if (say) speak(s.text);
+    }
+    function sub() {
+      const s = R.steps[i], isMove = ["walk", "left", "right"].includes(s.type);
+      $("sub").innerHTML = `<span>${TX.step} ${i + 1}/${R.steps.length}</span>` + (isMove && s.d ? `<span>${Math.max(0, Math.round(s.d - walked))} m ${TX.left}</span>` : "") + (i === 0 && !localStorage.getItem("north") ? `<span>${TX.faceFirst}</span>` : "");
+    }
+    function upd() { if (!R) return; const t = target(); $("arrow").style.opacity = t === null ? .4 : 1; const rot = t === null ? 0 : t - (heading - north); $("arrow").style.transform = `rotateX(58deg) rotateZ(${rot}deg)`; }
+    function next() { if (R && i < R.steps.length - 1) { i++; show(); } else if (R) { speak(TX.done); } } function prev() { if (i > 0) { i--; show(); } }
+    function calib() { const t = R && target(); if (t == null || !haveCompass) return; north = heading - t; put("north", north); $("sub").textContent = TX.cal; setTimeout(sub, 1500); upd(); }
+    function toggleSay() { say = !say; $("bsay").classList.toggle("on", say); if (!say) speechSynthesis.cancel(); } $("bsay").classList.add("on");
+    function speak(t) { if (!("speechSynthesis" in window)) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = VOICE[lang]; speechSynthesis.speak(u); }
+    /* step counter: peak detection on accelerometer magnitude, ~0.7 m per step */
+    let lp = 9.8, lastPeak = 0, above = false;
+    function onMotion(e) {
+      const a = e.accelerationIncludingGravity; if (!a || !auto || !R) return; const m = Math.hypot(a.x || 0, a.y || 0, a.z || 0); lp = lp * 0.9 + m * 0.1; const d = m - lp, now = Date.now();
+      if (!above && d > 1.4 && now - lastPeak > 330) {
+        above = true; lastPeak = now; walked += stride;// Update estimated live position
+        const currentStep = R.steps[i];
+
+        if (currentStep && currentStep.floor !== undefined) {
+          const floorNumber = currentStep.floor;
+
+          $("livePosition").textContent =
+            "📍 Estimated Location: Floor " + floorNumber +
+            " | Step " + (i + 1) + "/" + R.steps.length;
+        } const s = R.steps[i];
+        if (["walk", "left", "right"].includes(s.type) && s.d) { sub(); $("pi").style.width = (100 * (i + Math.min(1, walked / s.d)) / (R.steps.length - 1 || 1)) + "%"; if (walked >= s.d * 0.92) next(); }
+      }
+      if (d < 0.4) above = false;
+    }
+    function toggleAuto() { auto = !auto; $("bauto").classList.toggle("on", auto); walked = 0; } //ithun 
+    // async function begin() {
+    //   try {
+    //     const st = await navigator.mediaDevices.getUserMedia({
+    //       video: { facingMode: { ideal: "environment" } },
+    //       audio: false
+    //     });
+
+    //     $("cam").srcObject = st;
+    //   } catch (e) {
+    //     $("err").textContent = TX.cam + (e.message || e);
+    //   }
+    // } //ithee
+
+async function begin() {
+    const errorBox = $("err");
+    const video = $("cam");
+
+    try {
+        errorBox.textContent = "";
+
+        // Check HTTPS and browser support
+        if (!window.isSecureContext) {
+            throw new Error("HTTPS is required to access the camera.");
+        }
+
+        if (!navigator.mediaDevices ||
+            !navigator.mediaDevices.getUserMedia) {
+            throw new Error("Camera is not supported by this browser.");
+        }
+
+        // Request rear camera access
+        const stream = await navigator.mediaDevices.getUserMedia({
+            video: {
+                facingMode: { ideal: "environment" }
+            },
+            audio: false
+        });
+
+        video.srcObject = stream;
+        await video.play();
+
+        // Request compass permission on supported iPhones
+        if (typeof DeviceOrientationEvent !== "undefined" &&
+            typeof DeviceOrientationEvent.requestPermission === "function") {
+            const permission =
+                await DeviceOrientationEvent.requestPermission();
+
+            if (permission !== "granted") {
+                throw new Error("Compass permission was not granted.");
+            }
+        }
+
+        // Request motion permission on supported iPhones
+        if (typeof DeviceMotionEvent !== "undefined" &&
+            typeof DeviceMotionEvent.requestPermission === "function") {
+            const permission =
+                await DeviceMotionEvent.requestPermission();
+
+            if (permission !== "granted") {
+                throw new Error("Motion permission was not granted.");
+            }
+        }
+
+        // Compass and movement listeners
+        const on = (e) => {
+            let h = null;
+
+            if (e.webkitCompassHeading != null) {
+                h = e.webkitCompassHeading;
+            } else if (e.absolute && e.alpha != null) {
+                h = 360 - e.alpha;
+            }
+
+            if (h !== null) {
+                haveCompass = true;
+                heading = h;
+                upd();
+            }
+        };
+
+        window.addEventListener(
+            "deviceorientationabsolute", on, true
+        );
+
+        window.addEventListener(
+            "deviceorientation", on, true
+        );
+
+        window.addEventListener(
+            "devicemotion", onMotion, true
+        );
+
+        setTimeout(() => {
+            if (!haveCompass) {
+                $("sub").textContent = TX.nocomp;
+            }
+        }, 2500);
+
+        $("start").style.display = "none";
+        toggleAuto();
+
+        if (R) show();
+
+    } catch (error) {
+        errorBox.textContent =
+            TX.cam + (error.message || error);
+    }
+}
+
+    // {
+    //   try { const st = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: "environment" } }, audio: false }); $("cam").srcObject = st; } catch (e) { $("err").textContent = TX.cam + (e.message || e); if (!navigator.mediaDevices) { $("err").textContent += " (HTTPS required)"; } }
+    //   if (typeof DeviceOrientationEvent !== "undefined" && DeviceOrientationEvent.requestPermission) { try { await DeviceOrientationEvent.requestPermission(); } catch (e) { } }
+    //   if (typeof DeviceMotionEvent !== "undefined" && DeviceMotionEvent.requestPermission) { try { await DeviceMotionEvent.requestPermission(); } catch (e) { } }
+    //   const on = e => { let h = null; if (e.webkitCompassHeading != null) h = e.webkitCompassHeading; else if (e.absolute && e.alpha != null) h = 360 - e.alpha; if (h !== null) { haveCompass = true; heading = h; upd(); } };
+    //   addEventListener("deviceorientationabsolute", on, true); addEventListener("deviceorientation", on, true); addEventListener("devicemotion", onMotion, true);
+    //   setTimeout(() => { if (!haveCompass) $("sub").textContent = TX.nocomp; }, 2500);
+    //   $("start").style.display = "none"; toggleAuto(); if (R) show();
+    // }
+  </script>
+</body>
+
+</html>

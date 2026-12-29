@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="csrf" content="{{ csrf }}">
+  <title>Admin · Campus Navigator</title>
+  <style>
+    :root {
+      --bg: #f4f5fb;
+      --card: #fff;
+      --ink: #14182b;
+      --mut: #6a7391;
+      --pri: #4338ca;
+      --line: #e5e8f3;
+      --bad: #e11d48;
+      --ok: #16a34a
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 14px
+    }
+
+    .top {
+      background: linear-gradient(120deg, #312e81, #4338ca 60%, #0891b2);
+      color: #fff;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .top b {
+      font-size: 17px
+    }
+
+    .sp {
+      flex: 1
+    }
+
+    .top a {
+      color: #fff;
+      opacity: .9;
+      text-decoration: none;
+      font-size: 13px;
+      border: 1px solid #fff5;
+      padding: 5px 11px;
+      border-radius: 99px
+    }
+
+    nav {
+      display: flex;
+      gap: 4px;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      padding: 0 12px;
+      overflow: auto;
+      position: sticky;
+      top: 0;
+      z-index: 5
+    }
+
+    nav button {
+      border: 0;
+      background: none;
+      font: inherit;
+      padding: 13px 14px;
+      color: var(--mut);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap
+    }
+
+    nav button.on {
+      color: var(--pri);
+      border-color: var(--pri);
+      font-weight: 700
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 16px
+    }
+
+    section {
+      display: none
+    }
+
+    section.on {
+      display: block
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr))
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 1px 3px #0001
+    }
+
+    .kpi b {
+      font-size: 28px;
+      display: block
+    }
+
+    .kpi span {
+      color: var(--mut);
+      font-size: 12px
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 15px
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 8px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top
+    }
+
+    th {
+      font-size: 11px;
+      color: var(--mut);
+      text-transform: uppercase
+    }
+
+    input,
+    select,
+    textarea {
+      font: inherit;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--bg);
+      color: var(--ink);
+      width: 100%
+    }
+
+    textarea {
+      resize: vertical
+    }
+
+    label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--mut);
+      margin: 9px 0 3px;
+      text-transform: uppercase
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 9px;
+      padding: 8px 14px;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--pri);
+      color: #fff
+    }
+
+    .btn.s {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--line)
+    }
+
+    .btn.d {
+      background: #fee2e2;
+      color: #991b1b
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .row>* {
+      flex: 1;
+      min-width: 140px
+    }
+
+    .bar {
+      height: 14px;
+      border-radius: 7px;
+      background: linear-gradient(90deg, #4338ca, #06b6d4)
+    }
+
+    .rl {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 5px 0
+    }
+
+    .rl span:first-child {
+      width: 34px;
+      color: var(--mut)
+    }
+
+    .rl .t {
+      flex: 1;
+      background: var(--bg);
+      border-radius: 7px
+    }
+
+    .rl span:last-child {
+      width: 30px;
+      text-align: right
+    }
+
+    .star {
+      color: #f5b301
+    }
+
+    .tag {
+      display: inline-block;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 1px 8px;
+      font-size: 11px
+    }
+
+    .cols {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr 1fr
+    }
+
+    @media(max-width:860px) {
+      .cols {
+        grid-template-columns: 1fr
+      }
+    }
+
+    canvas {
+      width: 100%;
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+      cursor: crosshair
+    }
+
+    .tabs button {
+      border: 1px solid var(--line);
+      background: var(--card);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 0 4px 6px 0
+    }
+
+    .tabs button.on {
+      background: var(--pri);
+      color: #fff
+    }
+
+    .msg {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111827;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      display: none;
+      z-index: 9
+    }
+
+    .list {
+      max-height: 520px;
+      overflow: auto
+    }
+
+    .item {
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 1px solid transparent
+    }
+
+    .item:hover {
+      background: var(--bg)
+    }
+
+    .item.on {
+      background: var(--bg);
+      border-color: var(--pri)
+    }
+
+    .scroll {
+      overflow: auto
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top"><b>🛠 Campus Navigator · Admin</b><span class="sp"></span><span>Signed in as <b>{{ user
+        }}</b></span><a href="/" target="_blank">Open site</a><a href="/admin/logout">Sign out</a></div>
+  <nav id="nav"><button data-t="dash" class="on">Dashboard</button><button data-t="fb">Feedback</button><button
+      data-t="bot">Chatbot</button><button data-t="rooms">Rooms & map</button><button
+      data-t="set">Settings</button><button data-t="log">Audit log</button></nav>
+  <main>
+    <section id="dash" class="on">
+      <div class="grid" id="kpis"></div>
+      <div style="height:12px"></div>
+      <div class="cols">
+        <div class="card">
+          <h3>Rating distribution</h3>
+          <div id="dist"></div>
+        </div>
+        <div class="card">
+          <h3>Top destinations</h3>
+          <div id="top"></div>
+        </div>
+      </div>
+      <div style="height:12px"></div>
+      <div class="cols">
+        <div class="card">
+          <h3>Routes per day (14 days)</h3>
+          <div id="perday" style="display:flex;align-items:flex-end;gap:5px;height:120px"></div>
+        </div>
+        <div class="card">
+          <h3>Language usage</h3>
+          <div id="langs"></div>
+        </div>
+      </div>
+    </section>
+    <section id="fb">
+      <div class="card">
+        <div class="row" style="align-items:center">
+          <h3 style="flex:2">User feedback</h3><select id="fbf" style="flex:1" onchange="loadFb()">
+            <option value="">All ratings</option>
+            <option>5</option>
+            <option>4</option>
+            <option>3</option>
+            <option>2</option>
+            <option>1</option>
+          </select><a class="btn s" href="/admin/feedback.csv" style="flex:none;text-decoration:none">⬇ CSV</a>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Rating</th>
+                <th>Category</th>
+                <th>Comment</th>
+                <th>Route</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="fbt"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section id="bot">
+      <div class="cols">
+        <div class="card">
+          <h3>Intents (FAQ)</h3>
+          <div class="row"><input id="fsearch" placeholder="Filter…" oninput="renderFaq()"><button class="btn"
+              style="flex:none" onclick="newFaq()">+ New</button></div>
+          <div class="list" id="faqlist" style="margin-top:8px"></div>
+        </div>
+        <div class="card" id="faqedit">
+          <h3>Select an intent to edit</h3>
+        </div>
+      </div>
+      <div style="height:14px"></div>
+      <div class="cols">
+        <div class="card">
+          <h3>Unanswered questions <span class="tag" id="uncount"></span></h3>
+          <p style="color:var(--mut);margin:0 0 8px">Questions the bot could not answer. Add each as a phrasing of an
+            intent - that is how the bot learns.</p>
+          <div class="scroll list">
+            <table>
+              <tbody id="unt"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Test the bot</h3>
+          <div class="row"><input id="tt" placeholder="Type a question…"
+              onkeydown="if(event.key==='Enter')testBot()"><select id="tl" style="flex:none;width:90px">
+              <option value="en">EN</option>
+              <option value="hi">HI</option>
+              <option value="mr">MR</option>
+            </select><button class="btn" style="flex:none" onclick="testBot()">Test</button></div>
+          <pre id="tout"
+            style="background:var(--bg);padding:10px;border-radius:9px;white-space:pre-wrap;margin-top:10px"></pre>
+        </div>
+      </div>
+    </section>
+    <section id="rooms">
+      <div class="card">
+        <div class="tabs" id="rtabs"></div>
+        <div class="cols" style="grid-template-columns:2fr 1fr">
+          <div><canvas id="rmap"></canvas>
+            <div style="color:var(--mut);font-size:12px;margin-top:6px">Click a dot to select a room. With a room
+              selected, <b>Shift+click</b> (or tap "Pick position" then tap) on the map to move it. Red = closed.</div>
+          </div>
+          <div id="redit">
+            <h3>Select a room</h3>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <div class="row" style="align-items:end">
+          <div>
+            <h3>Add a new room on this floor</h3>
+          </div>
+        </div>
+        <div class="row">
+          <div><label>ID</label><input id="nid" placeholder="e.g. 130"></div>
+          <div style="flex:2"><label>Name</label><input id="nname"></div>
+          <div><label>Tags</label><input id="ntags" placeholder="lab classroom office"></div>
+          <div style="flex:none;align-self:end"><button class="btn s"
+              onclick="pickAdd=true;msg('Now click the map to place the room')">Pick position</button> <button
+              class="btn" onclick="addRoom()">Add</button></div>
+        </div>
+        <div style="color:var(--mut);font-size:12px;margin-top:6px">Position: <span id="npos">not set</span></div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3>Maintenance</h3>
+        <p style="color:var(--mut);margin:0 0 8px">Changes are stored in <code>data/overrides.json</code> on top of
+          <code>build_graph.py</code>. Corridor geometry is still edited in <code>build_graph.py</code>.</p><button
+          class="btn d" onclick="resetRooms()">Reset all room changes</button>
+      </div>
+    </section>
+    <section id="set">
+      <div class="cols">
+        <div class="card">
+          <h3>College information (used by the chatbot)</h3><label>College name (header)</label><input
+            id="i_college_name"><label>Timings</label><input id="i_timings"><label>Contact</label><input
+            id="i_contact"><label>Fees</label><input id="i_fees">
+          <div style="margin-top:12px"><button class="btn" onclick="saveInfo()">Save</button></div>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Change my password</h3><label>Current</label><input type="password" id="p_cur"
+              autocomplete="current-password"><label>New (8+ characters)</label><input type="password" id="p_new"
+              autocomplete="new-password">
+            <div style="margin-top:12px"><button class="btn" onclick="changePw()">Update password</button></div>
+          </div>
+          <div class="card" style="margin-top:12px">
+            <h3>Admin accounts</h3>
+            <div id="admins" style="margin-bottom:8px"></div>
+            <div class="row"><input id="a_u" placeholder="username"><input id="a_p" type="password"
+                placeholder="password (8+)" autocomplete="new-password"><button class="btn" style="flex:none"
+                onclick="addAdmin()">Add</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="log">
+      <div class="card">
+        <h3>Recent admin activity</h3>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Admin</th>
+                <th>Action</th>
+                <th>Detail</th>
+              </tr>
+            </thead>
+            <tbody id="auditt"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="msg" id="msgbox"></div>
+  <script>
+    const $ = id => document.getElementById(id), CSRF = document.querySelector('meta[name=csrf]').content;
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    function msg(t) { const m = $("msgbox"); m.textContent = t; m.style.display = "block"; clearTimeout(msg.t); msg.t = setTimeout(() => m.style.display = "none", 2800); }
+    async function api(u, method = "GET", body) {
+      const r = await fetch(u, { method, headers: { "Content-Type": "application/json", "X-CSRF-Token": CSRF }, body: body ? JSON.stringify(body) : undefined });
+      if (r.status === 401) { location.href = "/admin/login"; return; } const d = await r.json().catch(() => ({})); if (!r.ok) { msg(d.error || ("Error " + r.status)); throw d; } return d;
+    }
+    document.querySelectorAll("#nav button").forEach(b => b.onclick = () => { document.querySelectorAll("#nav button,main>section").forEach(x => x.classList.remove("on")); b.classList.add("on"); $(b.dataset.t).classList.add("on"); ({ dash: loadDash, fb: loadFb, bot: loadBot, rooms: loadRooms, set: loadSet, log: loadLog })[b.dataset.t](); });
+    const stars = n => '<span class="star">' + "★".repeat(n) + "☆".repeat(5 - n) + "</span>";
+    /* dashboard */
+    async function loadDash() {
+      const s = await api("/admin/api/stats");
+      $("kpis").innerHTML = [["⭐ " + s.avg_rating + " / 5", "Average rating"], [s.feedback_count, "Feedback received"], [s.searches_7d, "Routes (last 7 days)"], [s.searches_total, "Routes (all time)"], [s.unanswered_open, "Unanswered questions"]].map(k => `<div class="card kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+      const mx = Math.max(1, ...s.distribution); $("dist").innerHTML = s.distribution.map((n, i) => `<div class="rl"><span>${i + 1}★</span><div class="t"><div class="bar" style="width:${100 * n / mx}%"></div></div><span>${n}</span></div>`).reverse().join("");
+      $("top").innerHTML = s.top_destinations.length ? `<table>${s.top_destinations.map(t => `<tr><td>${esc(t.dest)}</td><td style="text-align:right">${t.n}</td></tr>`).join("")}</table>` : "<span style='color:var(--mut)'>No data yet</span>";
+      const pm = Math.max(1, ...s.per_day.map(d => d.n)); $("perday").innerHTML = s.per_day.map(d => `<div title="${d.d}: ${d.n}" style="flex:1;background:linear-gradient(#06b6d4,#4338ca);border-radius:5px 5px 0 0;height:${Math.max(4, 100 * d.n / pm)}%"></div>`).join("") || "<span style='color:var(--mut)'>No data yet</span>";
+      $("langs").innerHTML = s.languages.map(l => `<div class="rl"><span>${esc(l.lang)}</span><div class="t"><div class="bar" style="width:${100 * l.n / Math.max(1, s.searches_total)}%"></div></div><span>${l.n}</span></div>`).join("") || "<span style='color:var(--mut)'>No data yet</span>";
+    }
+    /* feedback */
+    async function loadFb() {
+      const rows = await api("/admin/api/feedback" + ($("fbf").value ? "?rating=" + $("fbf").value : ""));
+      $("fbt").innerHTML = rows.map(r => `<tr><td>${esc(r.ts)}</td><td>${stars(r.rating)}</td><td><span class="tag">${esc(r.category)}</span></td><td>${esc(r.comment)}</td><td>${esc(r.origin)} → ${esc(r.dest)}</td><td><button class="btn d" onclick="delFb(${r.id})">✕</button></td></tr>`).join("") || '<tr><td colspan="6" style="color:var(--mut)">No feedback yet</td></tr>';
+    }
+    async function delFb(i) { if (!confirm("Delete this feedback?")) return; await api("/admin/api/feedback/" + i, "DELETE"); loadFb(); }
+    /* chatbot */
+    let FAQ = [], cur = null;
+    async function loadBot() { FAQ = await api("/admin/api/faq"); renderFaq(); loadUn(); }
+    function renderFaq() { const f = $("fsearch").value.toLowerCase(); $("faqlist").innerHTML = FAQ.filter(x => !f || x.id.includes(f) || JSON.stringify(x.q).toLowerCase().includes(f)).map(x => `<div class="item ${cur === x.id ? "on" : ""}" onclick="editFaq('${esc(x.id)}')"><b>${esc(x.id)}</b> <span class="tag">${x.q.en.length + x.q.hi.length + x.q.mr.length} phrasings</span>${x.goto ? ` <span class="tag">→ ${esc(x.goto)}</span>` : ""}</div>`).join(""); }
+    function faqForm(x, isNew) {
+      return `<h3>${isNew ? "New intent" : "Edit: " + esc(x.id)}</h3>${isNew ? '<label>ID (letters, digits, _)</label><input id="f_id">' : ""}
+ <label>Phrasings - one per line</label><div class="row"><div><small>English</small><textarea id="f_qen" rows="5">${esc(x.q.en.join("\n"))}</textarea></div><div><small>हिन्दी</small><textarea id="f_qhi" rows="5">${esc(x.q.hi.join("\n"))}</textarea></div><div><small>मराठी</small><textarea id="f_qmr" rows="5">${esc(x.q.mr.join("\n"))}</textarea></div></div>
+ <label>Answers</label><input id="f_aen" placeholder="English" value="${esc(x.a.en)}"><div style="height:6px"></div><input id="f_ahi" placeholder="हिन्दी" value="${esc(x.a.hi)}"><div style="height:6px"></div><input id="f_amr" placeholder="मराठी" value="${esc(x.a.mr)}">
+ <label>Go to (optional): room id like F2_LIB, or nearest:toilet / nearest:exit / nearest:lift</label><input id="f_goto" value="${esc(x.goto || "")}">
+ <div style="margin-top:12px" class="row"><button class="btn" onclick="saveFaq(${isNew})">Save & retrain</button>${isNew ? "" : `<button class="btn d" onclick="delFaq()">Delete</button>`}</div><small style="color:var(--mut)">Use {timings}, {contact}, {fees} in answers to insert values from Settings.</small>`;
+    }
+    function editFaq(id) { cur = id; renderFaq(); $("faqedit").innerHTML = faqForm(FAQ.find(x => x.id === id), false); }
+    function newFaq() { cur = null; renderFaq(); $("faqedit").innerHTML = faqForm({ q: { en: [], hi: [], mr: [] }, a: { en: "", hi: "", mr: "" } }, true); }
+    function faqBody() { return { q: { en: $("f_qen").value, hi: $("f_qhi").value, mr: $("f_qmr").value }, a: { en: $("f_aen").value, hi: $("f_ahi").value, mr: $("f_amr").value }, goto: $("f_goto").value }; }
+    async function saveFaq(isNew) { const b = faqBody(); if (isNew) { b.id = $("f_id").value; await api("/admin/api/faq", "POST", b); cur = b.id.toLowerCase(); } else await api("/admin/api/faq/" + cur, "PUT", b); msg("Saved - bot retrained"); await loadBot(); editFaq(cur); }
+    async function delFaq() { if (!confirm("Delete intent " + cur + "?")) return; await api("/admin/api/faq/" + cur, "DELETE"); cur = null; $("faqedit").innerHTML = "<h3>Deleted</h3>"; loadBot(); }
+    async function loadUn() {
+      const u = await api("/admin/api/unanswered"); $("uncount").textContent = u.length;
+      $("unt").innerHTML = u.map(r => `<tr><td><b>${esc(r.text)}</b><br><small style="color:var(--mut)">${esc(r.lang)} · ${r.n}× · ${esc(r.last)}</small></td><td style="width:150px"><select id="us${r.id}">${FAQ.map(x => `<option>${esc(x.id)}</option>`).join("")}</select></td><td style="width:140px"><button class="btn" onclick="learn(${r.id})">Add</button> <button class="btn s" onclick="dismiss(${r.id})">✕</button></td></tr>`).join("") || '<tr><td style="color:var(--mut)">Nothing waiting 🎉</td></tr>';
+    }
+    async function learn(i) { await api(`/admin/api/unanswered/${i}/add`, "POST", { faq_id: $("us" + i).value }); msg("Learned"); loadBot(); }
+    async function dismiss(i) { await api(`/admin/api/unanswered/${i}/dismiss`, "POST", {}); loadUn(); }
+    async function testBot() { const r = await api("/admin/api/bot_test", "POST", { text: $("tt").value, lang: $("tl").value }); $("tout").textContent = `intent: ${r.intent}\nscore:  ${r.score}\n` + (r.rooms.length ? `rooms:  ${r.rooms.join(" | ")}\n` : "") + (r.goto ? `goto:   ${r.goto}\n` : "") + (r.answer ? `answer: ${r.answer}` : ""); }
+    /* rooms & map */
+    let RM = null, rf = 0, sel = null, pickMove = false, pickAdd = false, newPos = null, rimg = {};
+    async function loadRooms() { RM = await api("/admin/api/rooms"); $("rtabs").innerHTML = RM.floors.en.map((n, i) => `<button class="${i === rf ? "on" : ""}" onclick="rf=${i};sel=null;loadRoomsUI()">${i === 0 ? "Ground" : i}</button>`).join(""); $("redit").innerHTML = "<h3>Select a room</h3>"; drawRooms(); }
+    function loadRoomsUI() { document.querySelectorAll("#rtabs button").forEach((b, i) => b.classList.toggle("on", i === rf)); $("redit").innerHTML = "<h3>Select a room</h3>"; drawRooms(); }
+    function rimgGet(f) { if (!rimg[f]) { rimg[f] = new Image(); rimg[f].onload = drawRooms; rimg[f].src = `/static/floors/floor${f}.png`; } return rimg[f]; }
+    function geo() { const [cx, cy, cw, ch] = RM.meta.crop, W = 1600, H = Math.round(W * ch / cw); return { cx, cy, cw, ch, W, H, s: W / cw }; }
+    function drawRooms() {
+      if (!RM) return; const c = $("rmap"), g = geo(), ctx = c.getContext("2d"); c.width = g.W; c.height = g.H; const im = rimgGet(rf); if (!im.complete || !im.naturalWidth) return;
+      const k = im.naturalWidth / RM.meta.size[0]; ctx.drawImage(im, g.cx * k, g.cy * k, g.cw * k, g.ch * k, 0, 0, g.W, g.H);
+      RM.rooms.filter(r => r.floor === rf).forEach(r => { const x = (r.x - g.cx) * g.s, y = (r.y - g.cy) * g.s; ctx.beginPath(); ctx.arc(x, y, r.id === sel ? 13 : 8, 0, 7); ctx.fillStyle = r.disabled ? "#e11d48" : r.id === sel ? "#06b6d4" : r.added ? "#16a34a" : "#4338ca"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = "#fff"; ctx.stroke(); });
+      if (newPos) { ctx.beginPath(); ctx.arc((newPos.x - g.cx) * g.s, (newPos.y - g.cy) * g.s, 12, 0, 7); ctx.strokeStyle = "#16a34a"; ctx.lineWidth = 5; ctx.stroke(); }
+    }
+    $("rmap").addEventListener("click", e => {
+      if (!RM) return; const c = $("rmap"), g = geo(), b = c.getBoundingClientRect(), x = Math.round((e.clientX - b.left) / b.width * g.W / g.s + g.cx), y = Math.round((e.clientY - b.top) / b.height * g.H / g.s + g.cy);
+      if (pickAdd) { newPos = { x, y }; pickAdd = false; $("npos").textContent = x + ", " + y; drawRooms(); return; }
+      if (sel && (e.shiftKey || pickMove)) { $("r_x").value = x; $("r_y").value = y; pickMove = false; msg("Position set - press Save"); return; }
+      let best = null, bd = 18; RM.rooms.filter(r => r.floor === rf).forEach(r => { const d = Math.hypot(r.x - x, r.y - y); if (d < bd) { bd = d; best = r; } }); if (best) selRoom(best.id);
+    });
+    function selRoom(id) {
+      sel = id; const r = RM.rooms.find(x => x.id === id); drawRooms();
+      $("redit").innerHTML = `<h3>${esc(id)} ${r.disabled ? '<span class="tag" style="color:#e11d48">closed</span>' : ""}</h3><label>Name</label><input id="r_name" value="${esc(r.name)}"><div class="row"><div><label>X</label><input id="r_x" type="number" value="${r.x}"></div><div><label>Y</label><input id="r_y" type="number" value="${r.y}"></div></div>
+  <label>Tags</label><input id="r_tags" value="${esc((r.tags || []).join(" "))}"><div class="row" style="margin-top:12px"><button class="btn" onclick="saveRoom()">Save</button><button class="btn s" onclick="pickMove=true;msg('Click the new position on the map')">Pick position</button>${r.disabled ? `<button class="btn s" onclick="toggleRoom(false)">Re-open</button>` : `<button class="btn d" onclick="closeRoom()">${r.added ? "Delete" : "Close room"}</button>`}</div>`;
+    }
+    async function saveRoom() { await api("/admin/api/rooms/" + sel, "POST", { name: $("r_name").value, x: +$("r_x").value, y: +$("r_y").value, tags: $("r_tags").value }); msg("Saved - routes rebuilt"); const k = sel; await loadRooms(); selRoom(k); }
+    async function closeRoom() { if (!confirm("Close this room? It disappears from search and routes (can be re-opened).")) return; await api("/admin/api/rooms/" + sel, "DELETE"); sel = null; loadRooms(); msg("Room closed"); }
+    async function toggleRoom(d) { await api("/admin/api/rooms/" + sel, "POST", { disabled: d }); const k = sel; await loadRooms(); selRoom(k); }
+    async function addRoom() { if (!newPos) { msg("Pick a position on the map first"); return; } await api("/admin/api/rooms", "POST", { id: $("nid").value, name: $("nname").value, tags: $("ntags").value, floor: rf, x: newPos.x, y: newPos.y }); newPos = null; $("npos").textContent = "not set";["nid", "nname", "ntags"].forEach(i => $(i).value = ""); msg("Room added"); loadRooms(); }
+    async function resetRooms() { if (!confirm("Undo ALL room edits, additions and closures?")) return; await api("/admin/api/rooms_reset", "POST", {}); msg("Reset"); loadRooms(); }
+    /* settings / log */
+    async function loadSet() { const i = await api("/admin/api/info");["college_name", "timings", "contact", "fees"].forEach(k => $("i_" + k).value = i[k] || ""); const a = await api("/admin/api/admins"); $("admins").innerHTML = a.map(x => `<span class="tag">${esc(x.username)}</span> `).join(""); }
+    async function saveInfo() { await api("/admin/api/info", "PUT", Object.fromEntries(["college_name", "timings", "contact", "fees"].map(k => [k, $("i_" + k).value]))); msg("Saved"); }
+    async function changePw() { await api("/admin/api/password", "POST", { current: $("p_cur").value, new: $("p_new").value }); $("p_cur").value = $("p_new").value = ""; msg("Password updated"); }
+    async function addAdmin() { await api("/admin/api/admins", "POST", { username: $("a_u").value, password: $("a_p").value }); $("a_u").value = $("a_p").value = ""; msg("Admin added"); loadSet(); }
+    async function loadLog() { const r = await api("/admin/api/audit"); $("auditt").innerHTML = r.map(x => `<tr><td>${esc(x.ts)}</td><td>${esc(x.admin)}</td><td>${esc(x.action)}</td><td>${esc(x.detail)}</td></tr>`).join(""); }
+    loadDash();
+  </script>
+</body>
+
+</html>
