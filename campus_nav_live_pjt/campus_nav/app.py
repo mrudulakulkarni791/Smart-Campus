@@ -1,3 +1,4 @@
+from pathlib import Path
 import os as _os
 _os.chdir(_os.path.dirname(_os.path.abspath(__file__)))   # all data/ paths are relative to the project folder, whatever folder you launch from
 import os, json, time, secrets, csv, io, re
