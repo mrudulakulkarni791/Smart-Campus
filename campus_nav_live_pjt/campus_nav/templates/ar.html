@@ -229,7 +229,49 @@
     let R = null, i = 0, heading = 0, north = 0, haveCompass = false, auto = false, say = true, walked = 0, stride = 0.7;
     const get = (k, d) => { try { return parseFloat(localStorage.getItem(k)) || d } catch (e) { return d } }, put = (k, v) => { try { localStorage.setItem(k, v) } catch (e) { } };
     north = get("north", 0); stride = get("stride", 0.7);
-    fetch(`/api/route?from=${start}&to=${to}&lang=${lang}&mode=${mode}&nolog=1`).then(r => r.json()).then(r => { if (r.error) { $("err").textContent = "Route not found"; return; } R = r; show(); });
+    async function loadRoute() {
+    const errorBox = $("err");
+
+    try {
+        errorBox.textContent = "";
+
+        if (!to) {
+            throw new Error("Destination is missing. Please select a destination from the campus map.");
+        }
+
+        const params = new URLSearchParams({
+            from: start,
+            to: to,
+            lang: lang,
+            mode: mode,
+            nolog: "1"
+        });
+
+        const response = await fetch(`/api/route?${params.toString()}`);
+
+        const data = await response.json();
+
+        if (!response.ok || data.error) {
+            throw new Error(data.error || `Route request failed (${response.status})`);
+        }
+
+        if (!data.points || !data.steps || data.steps.length === 0) {
+            throw new Error("The server returned an incomplete route.");
+        }
+
+        R = data;
+        show();
+
+    } catch (error) {
+        console.error("Route loading error:", error);
+
+        errorBox.textContent =
+            "Route service unavailable: " + error.message;
+    }
+}
+
+loadRoute();
+    // fetch(`/api/route?from=${start}&to=${to}&lang=${lang}&mode=${mode}&nolog=1`).then(r => r.json()).then(r => { if (r.error) { $("err").textContent = "Route not found"; return; } R = r; show(); });
     const node = id => R.points.find(p => p.id === id), bearing = (a, b) => Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI;
     function target() { const s = R.steps[i], n = R.steps[i + 1]; if (!n || !["walk", "left", "right"].includes(s.type)) return null; const a = node(s.node), b = node(n.node); return a && b ? bearing(a, b) : null; }
     function show() {
@@ -284,24 +326,123 @@
     //   }
     // } //ithee
 
+// async function begin() {
+//     const errorBox = $("err");
+//     const video = $("cam");
+
+//     try {
+//         errorBox.textContent = "";
+
+//         // Check HTTPS and browser support
+//         if (!window.isSecureContext) {
+//             throw new Error("HTTPS is required to access the camera.");
+//         }
+
+//         if (!navigator.mediaDevices ||
+//             !navigator.mediaDevices.getUserMedia) {
+//             throw new Error("Camera is not supported by this browser.");
+//         }
+
+//         // Request rear camera access
+//         const stream = await navigator.mediaDevices.getUserMedia({
+//             video: {
+//                 facingMode: { ideal: "environment" }
+//             },
+//             audio: false
+//         });
+
+//         video.srcObject = stream;
+//         await video.play();
+
+//         // Request compass permission on supported iPhones
+//         if (typeof DeviceOrientationEvent !== "undefined" &&
+//             typeof DeviceOrientationEvent.requestPermission === "function") {
+//             const permission =
+//                 await DeviceOrientationEvent.requestPermission();
+
+//             if (permission !== "granted") {
+//                 throw new Error("Compass permission was not granted.");
+//             }
+//         }
+
+//         // Request motion permission on supported iPhones
+//         if (typeof DeviceMotionEvent !== "undefined" &&
+//             typeof DeviceMotionEvent.requestPermission === "function") {
+//             const permission =
+//                 await DeviceMotionEvent.requestPermission();
+
+//             if (permission !== "granted") {
+//                 throw new Error("Motion permission was not granted.");
+//             }
+//         }
+
+//         // Compass and movement listeners
+//         const on = (e) => {
+//             let h = null;
+
+//             if (e.webkitCompassHeading != null) {
+//                 h = e.webkitCompassHeading;
+//             } else if (e.absolute && e.alpha != null) {
+//                 h = 360 - e.alpha;
+//             }
+
+//             if (h !== null) {
+//                 haveCompass = true;
+//                 heading = h;
+//                 upd();
+//             }
+//         };
+
+//         window.addEventListener(
+//             "deviceorientationabsolute", on, true
+//         );
+
+//         window.addEventListener(
+//             "deviceorientation", on, true
+//         );
+
+//         window.addEventListener(
+//             "devicemotion", onMotion, true
+//         );
+
+//         setTimeout(() => {
+//             if (!haveCompass) {
+//                 $("sub").textContent = TX.nocomp;
+//             }
+//         }, 2500);
+
+//         $("start").style.display = "none";
+//         toggleAuto();
+
+//         if (R) show();
+
+//     } catch (error) {
+//         errorBox.textContent =
+//             TX.cam + (error.message || error);
+//     }
+// }
+
 async function begin() {
     const errorBox = $("err");
     const video = $("cam");
 
+    errorBox.textContent = "";
+
+    // Check HTTPS and camera support
+    if (!window.isSecureContext) {
+        errorBox.textContent = "Camera requires a secure HTTPS connection.";
+        return;
+    }
+
+    if (!navigator.mediaDevices ||
+        !navigator.mediaDevices.getUserMedia) {
+        errorBox.textContent =
+            "Camera is not supported. Please use Chrome or Safari.";
+        return;
+    }
+
     try {
-        errorBox.textContent = "";
-
-        // Check HTTPS and browser support
-        if (!window.isSecureContext) {
-            throw new Error("HTTPS is required to access the camera.");
-        }
-
-        if (!navigator.mediaDevices ||
-            !navigator.mediaDevices.getUserMedia) {
-            throw new Error("Camera is not supported by this browser.");
-        }
-
-        // Request rear camera access
+        // Request camera permission
         const stream = await navigator.mediaDevices.getUserMedia({
             video: {
                 facingMode: { ideal: "environment" }
@@ -312,72 +453,91 @@ async function begin() {
         video.srcObject = stream;
         await video.play();
 
-        // Request compass permission on supported iPhones
-        if (typeof DeviceOrientationEvent !== "undefined" &&
-            typeof DeviceOrientationEvent.requestPermission === "function") {
-            const permission =
-                await DeviceOrientationEvent.requestPermission();
-
-            if (permission !== "granted") {
-                throw new Error("Compass permission was not granted.");
-            }
-        }
-
-        // Request motion permission on supported iPhones
-        if (typeof DeviceMotionEvent !== "undefined" &&
-            typeof DeviceMotionEvent.requestPermission === "function") {
-            const permission =
-                await DeviceMotionEvent.requestPermission();
-
-            if (permission !== "granted") {
-                throw new Error("Motion permission was not granted.");
-            }
-        }
-
-        // Compass and movement listeners
-        const on = (e) => {
-            let h = null;
-
-            if (e.webkitCompassHeading != null) {
-                h = e.webkitCompassHeading;
-            } else if (e.absolute && e.alpha != null) {
-                h = 360 - e.alpha;
-            }
-
-            if (h !== null) {
-                haveCompass = true;
-                heading = h;
-                upd();
-            }
-        };
-
-        window.addEventListener(
-            "deviceorientationabsolute", on, true
-        );
-
-        window.addEventListener(
-            "deviceorientation", on, true
-        );
-
-        window.addEventListener(
-            "devicemotion", onMotion, true
-        );
-
-        setTimeout(() => {
-            if (!haveCompass) {
-                $("sub").textContent = TX.nocomp;
-            }
-        }, 2500);
-
+        // Camera is now working. Hide the start screen.
         $("start").style.display = "none";
-        toggleAuto();
+
+        // Enable step counting
+        if (!auto) {
+            toggleAuto();
+        }
 
         if (R) show();
 
     } catch (error) {
-        errorBox.textContent =
-            TX.cam + (error.message || error);
+        console.error("Camera error:", error);
+
+        let message = "Unable to open camera.";
+
+        if (error.name === "NotAllowedError") {
+            message = "Camera permission denied. Please allow camera access in browser settings.";
+        } else if (error.name === "NotFoundError") {
+            message = "No camera found on this device.";
+        } else if (error.name === "NotReadableError") {
+            message = "Camera is already being used by another application.";
+        } else if (error.name === "OverconstrainedError") {
+            message = "The requested camera is not available.";
+        }
+
+        errorBox.textContent = message;
+        return;
     }
+
+    // Compass permission - optional
+    try {
+        if (
+            typeof DeviceOrientationEvent !== "undefined" &&
+            typeof DeviceOrientationEvent.requestPermission === "function"
+        ) {
+            const permission =
+                await DeviceOrientationEvent.requestPermission();
+
+            if (permission !== "granted") {
+                console.warn("Compass permission denied.");
+            }
+        }
+
+        if (
+            typeof DeviceMotionEvent !== "undefined" &&
+            typeof DeviceMotionEvent.requestPermission === "function"
+        ) {
+            const permission =
+                await DeviceMotionEvent.requestPermission();
+
+            if (permission !== "granted") {
+                console.warn("Motion permission denied.");
+            }
+        }
+
+    } catch (error) {
+        console.warn("Motion sensor permission issue:", error);
+    }
+
+    // Register device sensors
+    const on = (e) => {
+        let h = null;
+
+        if (e.webkitCompassHeading != null) {
+            h = e.webkitCompassHeading;
+        } else if (e.absolute && e.alpha != null) {
+            h = 360 - e.alpha;
+        }
+
+        if (h !== null) {
+            haveCompass = true;
+            heading = h;
+            upd();
+        }
+    };
+
+    window.addEventListener("deviceorientationabsolute", on, true);
+    window.addEventListener("deviceorientation", on, true);
+    window.addEventListener("devicemotion", onMotion, true);
+
+    setTimeout(() => {
+        if (!haveCompass) {
+            $("sub").textContent = TX.nocomp;
+        }
+    }, 2500);
 }
 
     // {
