@@ -151,14 +151,18 @@ def route():
     # if not request.args.get("nolog"):
     #     db.run("INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)", (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"]))
     # return jsonify(r)
-    if not request.args.get("nolog"):
-        try:
-            db.run(
-                "INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)",
-                (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"])
-        except Exception:
-            app.logger.exception("Route search logging failed")
-    return jsonify(r)
+    
+if not request.args.get("nolog"):
+    try:
+        db.run(
+            "INSERT INTO searches(ts,origin,dest,lang,mode,meters) VALUES(?,?,?,?,?,?)",
+            (db.now(), r["from"], r["to"], lang, mode_of(request.args), r["meters"])
+        )
+    except Exception as e:
+        app.logger.warning("Search history could not be saved: %s", e)
+
+return jsonify(r)
+
 
 # @app.route("/api/chat", methods=["POST"])
 # def chat():
