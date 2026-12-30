@@ -837,10 +837,27 @@
           </small>
         </div>
 
+      <div id="qrScannerPanel" style="display:none; margin-bottom:14px;
+      padding:14px; border:1px solid var(--line); border-radius:12px;
+      background:var(--bg);">
+          <strong>Scan your floor QR code</strong>
+          <p style="font-size:12px;color:var(--mut);">
+            Point your rear camera at the QR code near the central staircase or lift.
+          </p>
+      <div id="qr-reader" style="width:100%; overflow:hidden;"></div>
+          <button class="btn s" type="button" onclick="stopFloorQR()"
+          style="width:100%; margin-top:10px;">
+          ✕ Stop Scanner
+        </button>
+       </div>
+
         <button class="btn p" onclick="openAR()">
           📷 Start camera guidance
         </button>
-      </div>
+        <button class="btn s" type="button" onclick="startFloorQR()">
+          ▦ Scan QR Code
+        </button>
+        </div>
 
       <select id="from" style="display:none;"></select>
       <label class="l" id="t_from">LIVE LOCATION</label>
@@ -956,6 +973,7 @@
   </div>
   <div class="toast" id="toast"></div>
 
+  <script src="https://unpkg.com/html5-qrcode"></script>
   <script>
     const $ = id => document.getElementById(id), VOICE = { en: "en-IN", hi: "hi-IN", mr: "mr-IN" };
     const UI = {
@@ -976,6 +994,8 @@
     fetch("/api/meta").then(r => r.json()).then(m => {
       M = m; $("college").textContent = m.college + " Navigator"; document.title = m.college + " Campus Navigator";
       for (let f = 0; f < 6; f++) { const b = document.createElement("button"); b.id = "tab" + f; b.onclick = () => { floor = f; tabs(); draw(); }; $("tabs").appendChild(b); }
+      $("liveLocation").textContent = getLocationName(start);
+      $("locationStatus").textContent = "Starting location loaded successfully.";
       fill(); renderFloorCards(); applyLang(); tabs(); draw(); anim(); ratingSummary();
       if (params.get("to")) go(params.get("to"));
     });
@@ -1107,6 +1127,109 @@
       floor = route.steps[i].floor; tabs(); draw(); if (i === route.steps.length - 1) setTimeout(() => toast(T("arrived"), openFb), 600);
     }
     function openAR() { if (!route) { go().then(openAR); return; } location.href = `/ar?start=${start}&to=${route.to}&lang=${L()}&mode=${mode}`; }
+
+    /* ---- Floor QR Scanner ---- */
+
+    let floorQRScanner = null;
+    let qrScannerBusy = false;
+
+    function getLocationName(id) {
+      const floor = id.substring(1, 2);
+
+      if (id.endsWith("_stairC"))
+        return `Floor ${floor} - Central Staircase`;
+
+      if (id.endsWith("_liftC"))
+        return `Floor ${floor} - Lift`;
+
+      if (id === "F0_gate")
+        return "Main Gate";
+
+      return id;
+    }
+
+    async function startFloorQR() {
+      if (qrScannerBusy) return;
+
+      if (!window.isSecureContext) {
+        toast("Camera requires HTTPS. Please open the deployed website.");
+        return;
+      }
+
+      if (!window.Html5Qrcode) {
+        toast("QR scanner could not load. Check your internet connection.");
+        return;
+      }
+
+      $("qrScannerPanel").style.display = "block";
+      qrScannerBusy = true;
+
+      try {
+        floorQRScanner = new Html5Qrcode("qr-reader");
+
+        await floorQRScanner.start(
+          { facingMode: "environment" },
+          {
+            fps: 10,
+            qrbox: { width: 230, height: 230 },
+            aspectRatio: 1
+          },
+          async (decodedText) => {
+            let scannedStart = "";
+
+            try {
+              const scannedURL = new URL(decodedText);
+              scannedStart = scannedURL.searchParams.get("start") || "";
+            } catch (e) {
+              scannedStart = decodedText.trim();
+            }
+
+            if (!/^F[0-5]_(stairC|liftC)$/.test(scannedStart)) {
+              toast("Invalid campus floor QR code.");
+              return;
+            }
+
+            start = scannedStart;
+
+            $("liveLocation").textContent = getLocationName(start);
+            $("locationStatus").textContent =
+              "Location updated successfully using floor QR code.";
+
+            await stopFloorQR();
+
+            toast("Starting location updated successfully!");
+
+            if (route) {
+              go(route.to, true, true);
+            }
+          },
+          () => {}
+        );
+
+      } catch (error) {
+        console.error("QR camera error:", error);
+        $("qrScannerPanel").style.display = "none";
+        qrScannerBusy = false;
+        toast("Unable to open camera. Allow camera permission and try again.");
+      }
+    }
+
+    async function stopFloorQR() {
+      if (floorQRScanner) {
+        try {
+          if (floorQRScanner.isScanning) {
+            await floorQRScanner.stop();
+          }
+          await floorQRScanner.clear();
+        } catch (error) {
+          console.log("QR scanner stopped:", error);
+        }
+      }
+
+      floorQRScanner = null;
+      qrScannerBusy = false;
+      $("qrScannerPanel").style.display = "none";
+    }
 
     /* ---- map ---- */
     function zoom(d) { zm = Math.max(1, Math.min(3, zm + d)); $("map").style.width = (zm * 100) + "%"; }
