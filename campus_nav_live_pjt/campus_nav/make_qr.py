@@ -6,7 +6,7 @@ _os.chdir(_os.path.dirname(_os.path.abspath(__file__)))   # all data/ paths are 
 
 import sys, os, json, qrcode
 from PIL import Image, ImageDraw
-BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://your-domain.com").rstrip("/")
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://smart-campus-rosy-iota.vercel.app/").rstrip("/")
 FLOOR = ["Ground floor", "1st floor", "2nd floor", "3rd floor", "4th floor", "5th floor"]
 os.makedirs("qr", exist_ok=True)
 
